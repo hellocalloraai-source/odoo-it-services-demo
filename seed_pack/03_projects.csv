@@ -1,0 +1,17 @@
+name,partner_id,billing_type,start_date,end_date,planned_team_size,contract_value_usd,currency,status_note
+Core Banking Modernization,Northbridge Bank,T&M,2026-07-06,,14,0,USD,STAR ACCOUNT
+Fraud Analytics Platform,Northbridge Bank,Fixed Price,2026-07-20,2026-12-18,9,520000,USD,STAR ACCOUNT
+Customer 360 Data Lake,Northbridge Bank,T&M,2026-08-03,,8,0,USD,STAR ACCOUNT
+Claims Automation (GenAI),Aurelia Insurance Group,Fixed Price,2026-07-13,2026-12-11,10,610000,GBP,On track
+Policy Admin Support,Aurelia Insurance Group,Managed Services,2026-07-01,,6,48000,GBP,On track
+Regulatory Reporting Suite,Helvetia Retail Credit,T&M,2026-08-10,,7,0,EUR,On track
+EHR Integration Program,MediCore Health Systems,T&M,2026-07-06,,12,0,USD,On track
+Patient Portal Revamp,MediCore Health Systems,Fixed Price,2026-08-17,2026-12-25,8,340000,USD,On track
+Hospital ERP Migration,Sanjeevani Hospitals,Fixed Price,2026-07-13,2026-12-04,11,300000,INR,"TROUBLED: effort overrun, margin negative"
+Clinical Trials Data Hub,PharmaNova Labs,T&M,2026-08-03,,6,0,GBP,On track
+Pipeline Monitoring IoT,TerraFuel Energy,T&M,2026-07-20,,9,0,USD,On track
+Smart Factory Analytics,Kestrel Manufacturing,Fixed Price,2026-08-24,2027-01-15,7,280000,EUR,On track
+Omnichannel Retail Platform,BharatMart Retail,T&M,2026-07-06,,10,0,INR,On track
+Network Ops Automation,Skyline Telecom,Managed Services,2026-07-01,,8,72000,USD,On track
+Streaming QA Automation,Lumen Broadcast,T&M,2026-09-07,,5,0,GBP,On track
+Cloud Cost Optimization,Pinnacle Cloud Services,Fixed Price,2026-09-14,2026-12-30,4,120000,INR,On track

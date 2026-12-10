@@ -1,0 +1,181 @@
+name,job_title,department_id,work_location,work_email,skills_note,hourly_cost_usd,joining_date
+Varun Iyer,Senior Associate,Delivery - Financial Services,Bhopal,varun.iyer@demo-itservices.example,"Python,SAP",24,2021-08-10
+Gaurav Krishnan,Associate,Delivery - Healthcare,Pune,gaurav.krishnan@demo-itservices.example,"Salesforce,Data Engineering",16,2021-06-21
+Tanvi Tiwari,Associate,Cloud & Infrastructure,Bhopal,tanvi.tiwari@demo-itservices.example,".NET,Data Engineering",16,2022-10-25
+Meera Reddy,Associate,Cloud & Infrastructure,Chennai,meera.reddy@demo-itservices.example,"Python,DevOps",16,2023-04-06
+Ishaan Rao,Manager,Quality Engineering,Chennai,ishaan.rao@demo-itservices.example,"Java,GenAI",50,2025-01-05
+Nikhil Pillai,Associate,Delivery - Products & Resources,Pune,nikhil.pillai@demo-itservices.example,"DevOps,QA Automation",16,2025-06-22
+Priya Raghavan,Associate,Data & AI,Bhopal,priya.raghavan@demo-itservices.example,"Cloud (AWS/Azure),Python",16,2021-08-11
+Ishaan Pillai,Associate,Data & AI,Chennai,ishaan.pillai@demo-itservices.example,".NET,QA Automation",16,2022-12-26
+Neha Deshmukh,Associate,Data & AI,Pune,neha.deshmukh@demo-itservices.example,"Python,.NET",16,2024-12-27
+Sneha Patel,Senior Associate,Delivery - Products & Resources,Pune,sneha.patel@demo-itservices.example,"Salesforce,SAP",24,2022-08-21
+Arjun Joshi,Lead,Cloud & Infrastructure,Chennai,arjun.joshi@demo-itservices.example,"Data Engineering,Cloud (AWS/Azure)",36,2019-09-29
+Neha Tiwari,Manager,Delivery - Products & Resources,Bhopal,neha.tiwari@demo-itservices.example,"GenAI,Data Engineering",50,2024-02-23
+Siddharth Menon,Associate,Data & AI,Pune,siddharth.menon@demo-itservices.example,"Salesforce,Cloud (AWS/Azure)",16,2025-07-22
+Harsh Tiwari,Senior Associate,Delivery - Healthcare,Bhopal,harsh.tiwari@demo-itservices.example,"Salesforce,GenAI",24,2020-01-08
+Arjun Nair,Associate,Delivery - Healthcare,Pune,arjun.nair@demo-itservices.example,"Data Engineering,Python",16,2023-04-26
+Anjali Krishnan,Director,Quality Engineering,Chennai,anjali.krishnan@demo-itservices.example,"Salesforce,Java",82,2020-04-14
+Varun Menon,Lead,Delivery - Products & Resources,Bhopal,varun.menon@demo-itservices.example,"Cloud (AWS/Azure),Data Engineering",36,2020-10-09
+Yash Sharma,Senior Manager,Data & AI,Chennai,yash.sharma@demo-itservices.example,"Salesforce,.NET",64,2024-09-10
+Ishaan Sable,Associate,Data & AI,Pune,ishaan.sable@demo-itservices.example,"DevOps,SAP",16,2020-09-18
+Deepak Patel,Senior Associate,Cloud & Infrastructure,Pune,deepak.patel@demo-itservices.example,"Java,QA Automation",24,2024-06-24
+Vivaan Nair,Manager,Cloud & Infrastructure,Chennai,vivaan.nair@demo-itservices.example,"SAP,Java",50,2021-09-13
+Karan Iyer,Lead,Cloud & Infrastructure,Bhopal,karan.iyer@demo-itservices.example,"Salesforce,.NET",36,2020-06-09
+Sanjay Agarwal,Associate,Quality Engineering,Pune,sanjay.agarwal@demo-itservices.example,"Data Engineering,SAP",16,2025-01-17
+Shruti Pillai,Director,Data & AI,Chennai,shruti.pillai@demo-itservices.example,"GenAI,Salesforce",82,2024-01-24
+Nikhil Joshi,Associate,Delivery - Products & Resources,Bhopal,nikhil.joshi@demo-itservices.example,"DevOps,Salesforce",16,2021-07-31
+Kavya Sharma,Associate,Data & AI,Bhopal,kavya.sharma@demo-itservices.example,"SAP,Python",16,2019-05-09
+Manish Iyer,Senior Associate,Delivery - Products & Resources,Pune,manish.iyer@demo-itservices.example,"GenAI,SAP",24,2025-01-17
+Rahul Banerjee,Manager,Quality Engineering,Pune,rahul.banerjee@demo-itservices.example,"GenAI,SAP",50,2024-04-21
+Divya Kulkarni,Associate,Data & AI,Chennai,divya.kulkarni@demo-itservices.example,"QA Automation,Data Engineering",16,2023-08-11
+Yash Banerjee,Associate,Data & AI,Pune,yash.banerjee@demo-itservices.example,"Python,Java",16,2023-07-08
+Manish Nair,Associate,Delivery - Healthcare,Pune,manish.nair@demo-itservices.example,"GenAI,.NET",16,2023-09-25
+Diya Menon,Senior Associate,Cloud & Infrastructure,Bhopal,diya.menon@demo-itservices.example,"GenAI,Salesforce",24,2020-02-06
+Arjun Sable,Director,Cloud & Infrastructure,Bhopal,arjun.sable@demo-itservices.example,"Python,SAP",82,2020-11-12
+Divya Bose,Senior Associate,Cloud & Infrastructure,Chennai,divya.bose@demo-itservices.example,"Java,.NET",24,2023-04-02
+Aarav Pillai,Associate,Cloud & Infrastructure,Chennai,aarav.pillai@demo-itservices.example,"Cloud (AWS/Azure),Data Engineering",16,2025-03-26
+Rekha Reddy,Associate,Delivery - Healthcare,Bhopal,rekha.reddy@demo-itservices.example,"DevOps,Salesforce",16,2019-09-07
+Vikram Verma,Associate,Delivery - CMT,Pune,vikram.verma@demo-itservices.example,"Salesforce,.NET",16,2019-08-21
+Gaurav Iyer,Manager,Delivery - Financial Services,Pune,gaurav.iyer@demo-itservices.example,"Python,SAP",50,2023-07-12
+Nikhil Tiwari,Associate,Quality Engineering,Bhopal,nikhil.tiwari@demo-itservices.example,"DevOps,Python",16,2023-09-14
+Swati Singh,Manager,Delivery - Healthcare,Pune,swati.singh@demo-itservices.example,"QA Automation,SAP",50,2021-12-23
+Lakshmi Reddy,Lead,Delivery - Products & Resources,Chennai,lakshmi.reddy@demo-itservices.example,"QA Automation,Python",36,2019-02-08
+Yash Krishnan,Director,Delivery - Financial Services,Bhopal,yash.krishnan@demo-itservices.example,"Salesforce,SAP",82,2024-09-03
+Pooja Reddy,Manager,Delivery - Financial Services,Bhopal,pooja.reddy@demo-itservices.example,"QA Automation,Cloud (AWS/Azure)",50,2020-10-08
+Tanvi Agarwal,Lead,Quality Engineering,Pune,tanvi.agarwal@demo-itservices.example,"Salesforce,Java",36,2025-03-21
+Shruti Deshmukh,Associate,Delivery - Healthcare,Chennai,shruti.deshmukh@demo-itservices.example,"Python,DevOps",16,2025-03-16
+Riya Krishnan,Associate,Delivery - Products & Resources,Bhopal,riya.krishnan@demo-itservices.example,"Cloud (AWS/Azure),Salesforce",16,2024-06-24
+Pooja Verma,Associate,Delivery - CMT,Chennai,pooja.verma@demo-itservices.example,"Java,DevOps",16,2022-09-28
+Rahul Sable,Senior Manager,Delivery - Healthcare,Pune,rahul.sable@demo-itservices.example,"GenAI,Salesforce",64,2023-10-18
+Nandini Sharma,Associate,Data & AI,Bhopal,nandini.sharma@demo-itservices.example,"Salesforce,Java",16,2023-02-21
+Nandini Reddy,Senior Associate,Delivery - Financial Services,Chennai,nandini.reddy@demo-itservices.example,"QA Automation,Java",24,2023-01-05
+Sneha Deshmukh,Associate,Cloud & Infrastructure,Pune,sneha.deshmukh@demo-itservices.example,"Data Engineering,.NET",16,2021-08-27
+Ananya Patel,Manager,Delivery - Financial Services,Bhopal,ananya.patel@demo-itservices.example,"QA Automation,Data Engineering",50,2021-10-13
+Meera Patel,Lead,Delivery - Financial Services,Chennai,meera.patel@demo-itservices.example,"Java,GenAI",36,2021-06-30
+Priya Chauhan,Senior Associate,Cloud & Infrastructure,Bhopal,priya.chauhan@demo-itservices.example,"SAP,Java",24,2021-03-02
+Lakshmi Singh,Associate,Delivery - Financial Services,Chennai,lakshmi.singh@demo-itservices.example,"QA Automation,Salesforce",16,2023-06-26
+Varun Singh,Manager,Delivery - Financial Services,Chennai,varun.singh@demo-itservices.example,".NET,Cloud (AWS/Azure)",50,2019-06-06
+Ishaan Krishnan,Senior Associate,Data & AI,Chennai,ishaan.krishnan@demo-itservices.example,"Data Engineering,Salesforce",24,2020-04-18
+Anjali Tiwari,Associate,Delivery - Financial Services,Pune,anjali.tiwari@demo-itservices.example,"Data Engineering,Java",16,2024-10-30
+Varun Deshmukh,Lead,Data & AI,Pune,varun.deshmukh@demo-itservices.example,"SAP,QA Automation",36,2023-11-02
+Rohan Deshmukh,Manager,Quality Engineering,Chennai,rohan.deshmukh@demo-itservices.example,"Python,Cloud (AWS/Azure)",50,2024-09-08
+Divya Singh,Senior Associate,Delivery - Products & Resources,Pune,divya.singh@demo-itservices.example,".NET,SAP",24,2023-09-19
+Anjali Deshmukh,Lead,Delivery - Healthcare,Pune,anjali.deshmukh@demo-itservices.example,"DevOps,Cloud (AWS/Azure)",36,2023-07-22
+Shruti Gupta,Associate,Cloud & Infrastructure,Pune,shruti.gupta@demo-itservices.example,"DevOps,QA Automation",16,2024-03-19
+Tanvi Chauhan,Lead,Quality Engineering,Chennai,tanvi.chauhan@demo-itservices.example,".NET,Python",36,2022-03-08
+Gaurav Deshmukh,Senior Associate,Delivery - Products & Resources,Bhopal,gaurav.deshmukh@demo-itservices.example,"SAP,Cloud (AWS/Azure)",24,2021-07-09
+Priya Reddy,Associate,Delivery - Healthcare,Chennai,priya.reddy@demo-itservices.example,"DevOps,Python",16,2024-02-09
+Divya Sable,Senior Associate,Data & AI,Pune,divya.sable@demo-itservices.example,"Data Engineering,GenAI",24,2023-06-25
+Sneha Reddy,Lead,Delivery - Financial Services,Bhopal,sneha.reddy@demo-itservices.example,"Data Engineering,SAP",36,2020-12-21
+Swati Chauhan,Associate,Delivery - Healthcare,Bhopal,swati.chauhan@demo-itservices.example,"GenAI,.NET",16,2024-03-18
+Swati Agarwal,Senior Associate,Cloud & Infrastructure,Chennai,swati.agarwal@demo-itservices.example,"DevOps,Salesforce",24,2023-10-14
+Nandini Chauhan,Manager,Data & AI,Chennai,nandini.chauhan@demo-itservices.example,"GenAI,Cloud (AWS/Azure)",50,2021-10-09
+Meera Mishra,Senior Associate,Delivery - Healthcare,Chennai,meera.mishra@demo-itservices.example,"GenAI,Python",24,2022-03-16
+Sneha Menon,Associate,Quality Engineering,Bhopal,sneha.menon@demo-itservices.example,".NET,DevOps",16,2021-08-05
+Anjali Raghavan,Associate,Delivery - Healthcare,Bhopal,anjali.raghavan@demo-itservices.example,"Data Engineering,DevOps",16,2022-09-17
+Varun Chauhan,Senior Associate,Delivery - Healthcare,Chennai,varun.chauhan@demo-itservices.example,"Data Engineering,Java",24,2025-06-16
+Anjali Bose,Associate,Delivery - Products & Resources,Chennai,anjali.bose@demo-itservices.example,"Data Engineering,DevOps",16,2025-01-13
+Varun Krishnan,Manager,Delivery - CMT,Bhopal,varun.krishnan@demo-itservices.example,"Cloud (AWS/Azure),Data Engineering",50,2024-06-12
+Vivaan Pillai,Associate,Data & AI,Chennai,vivaan.pillai@demo-itservices.example,".NET,GenAI",16,2020-06-06
+Varun Sharma,Manager,Quality Engineering,Pune,varun.sharma@demo-itservices.example,"Java,Python",50,2023-10-22
+Rahul Chauhan,Associate,Delivery - Products & Resources,Chennai,rahul.chauhan@demo-itservices.example,"QA Automation,SAP",16,2024-02-06
+Vikram Singh,Lead,Delivery - CMT,Chennai,vikram.singh@demo-itservices.example,"Data Engineering,Cloud (AWS/Azure)",36,2019-12-02
+Sanjay Sharma,Lead,Delivery - Financial Services,Chennai,sanjay.sharma@demo-itservices.example,"SAP,Python",36,2019-06-14
+Vivaan Joshi,Associate,Delivery - Financial Services,Pune,vivaan.joshi@demo-itservices.example,".NET,SAP",16,2020-06-01
+Sanjay Deshmukh,Associate,Delivery - Healthcare,Chennai,sanjay.deshmukh@demo-itservices.example,"Cloud (AWS/Azure),QA Automation",16,2020-11-18
+Nikhil Patel,Senior Manager,Delivery - Financial Services,Pune,nikhil.patel@demo-itservices.example,"Java,Cloud (AWS/Azure)",64,2025-06-16
+Anjali Pillai,Senior Manager,Delivery - Healthcare,Bhopal,anjali.pillai@demo-itservices.example,"DevOps,SAP",64,2020-02-22
+Aditya Rao,Senior Associate,Data & AI,Chennai,aditya.rao@demo-itservices.example,"Python,Salesforce",24,2022-10-29
+Aarav Desai,Lead,Delivery - Financial Services,Chennai,aarav.desai@demo-itservices.example,"QA Automation,GenAI",36,2020-09-18
+Harsh Patel,Lead,Data & AI,Chennai,harsh.patel@demo-itservices.example,"DevOps,Salesforce",36,2024-06-03
+Yash Desai,Lead,Quality Engineering,Chennai,yash.desai@demo-itservices.example,"QA Automation,SAP",36,2019-12-21
+Meera Chauhan,Associate,Delivery - CMT,Pune,meera.chauhan@demo-itservices.example,"DevOps,Data Engineering",16,2022-10-09
+Vivaan Bose,Manager,Delivery - Healthcare,Chennai,vivaan.bose@demo-itservices.example,"SAP,QA Automation",50,2021-11-24
+Manish Menon,Manager,Data & AI,Chennai,manish.menon@demo-itservices.example,"Salesforce,Java",50,2024-10-17
+Priya Iyer,Associate,Delivery - CMT,Chennai,priya.iyer@demo-itservices.example,"Salesforce,SAP",16,2024-05-04
+Rekha Chauhan,Lead,Delivery - Financial Services,Chennai,rekha.chauhan@demo-itservices.example,"SAP,Data Engineering",36,2021-09-23
+Deepak Bose,Senior Associate,Delivery - Products & Resources,Chennai,deepak.bose@demo-itservices.example,"Salesforce,QA Automation",24,2022-12-12
+Yash Menon,Associate,Delivery - Healthcare,Bhopal,yash.menon@demo-itservices.example,"SAP,QA Automation",16,2020-05-04
+Varun Raghavan,Associate,Delivery - Healthcare,Pune,varun.raghavan@demo-itservices.example,"GenAI,Cloud (AWS/Azure)",16,2025-08-11
+Swati Krishnan,Associate,Delivery - Financial Services,Bhopal,swati.krishnan@demo-itservices.example,"Cloud (AWS/Azure),SAP",16,2023-01-18
+Diya Gupta,Associate,Quality Engineering,Bhopal,diya.gupta@demo-itservices.example,"Cloud (AWS/Azure),Java",16,2019-08-12
+Nandini Gupta,Lead,Delivery - Healthcare,Pune,nandini.gupta@demo-itservices.example,"GenAI,Python",36,2019-02-20
+Riya Bose,Senior Associate,Delivery - Products & Resources,Bhopal,riya.bose@demo-itservices.example,"Java,Cloud (AWS/Azure)",24,2024-05-10
+Nikhil Iyer,Senior Associate,Delivery - Financial Services,Pune,nikhil.iyer@demo-itservices.example,"Java,.NET",24,2020-09-03
+Shruti Iyer,Director,Delivery - Financial Services,Pune,shruti.iyer@demo-itservices.example,"Data Engineering,SAP",82,2024-11-10
+Anjali Chauhan,Manager,Delivery - Products & Resources,Pune,anjali.chauhan@demo-itservices.example,"Data Engineering,Cloud (AWS/Azure)",50,2025-05-18
+Arjun Krishnan,Senior Manager,Delivery - Financial Services,Bhopal,arjun.krishnan@demo-itservices.example,"SAP,Cloud (AWS/Azure)",64,2019-11-29
+Ananya Joshi,Associate,Delivery - Financial Services,Bhopal,ananya.joshi@demo-itservices.example,"Java,Data Engineering",16,2024-01-20
+Sanjay Gupta,Associate,Delivery - Products & Resources,Pune,sanjay.gupta@demo-itservices.example,"Cloud (AWS/Azure),GenAI",16,2019-10-19
+Kavya Menon,Lead,Data & AI,Pune,kavya.menon@demo-itservices.example,"SAP,Data Engineering",36,2020-04-15
+Varun Joshi,Lead,Delivery - Products & Resources,Bhopal,varun.joshi@demo-itservices.example,"Python,Java",36,2020-11-10
+Shruti Krishnan,Lead,Quality Engineering,Chennai,shruti.krishnan@demo-itservices.example,"GenAI,Python",36,2024-04-03
+Shruti Raghavan,Senior Associate,Delivery - Products & Resources,Pune,shruti.raghavan@demo-itservices.example,"Salesforce,GenAI",24,2023-11-29
+Karan Krishnan,Associate,Delivery - CMT,Pune,karan.krishnan@demo-itservices.example,"QA Automation,Cloud (AWS/Azure)",16,2019-04-16
+Karan Joshi,Senior Manager,Cloud & Infrastructure,Pune,karan.joshi@demo-itservices.example,"DevOps,Java",64,2022-01-08
+Aditya Patel,Senior Associate,Data & AI,Chennai,aditya.patel@demo-itservices.example,"Cloud (AWS/Azure),.NET",24,2025-07-25
+Harsh Sable,Lead,Delivery - Financial Services,Chennai,harsh.sable@demo-itservices.example,"QA Automation,Data Engineering",36,2022-09-27
+Vikram Deshmukh,Associate,Delivery - Healthcare,Chennai,vikram.deshmukh@demo-itservices.example,"Data Engineering,GenAI",16,2022-03-26
+Lakshmi Agarwal,Associate,Delivery - Financial Services,Chennai,lakshmi.agarwal@demo-itservices.example,"Cloud (AWS/Azure),QA Automation",16,2020-04-19
+Lakshmi Mishra,Lead,Delivery - Financial Services,Pune,lakshmi.mishra@demo-itservices.example,"Salesforce,GenAI",36,2023-08-20
+Arjun Kulkarni,Senior Associate,Quality Engineering,Chennai,arjun.kulkarni@demo-itservices.example,"GenAI,Java",24,2021-04-13
+Meera Agarwal,Associate,Delivery - Products & Resources,Chennai,meera.agarwal@demo-itservices.example,"GenAI,Python",16,2019-04-29
+Sneha Raghavan,Associate,Quality Engineering,Bhopal,sneha.raghavan@demo-itservices.example,"Salesforce,Data Engineering",16,2020-01-17
+Kavya Nair,Senior Associate,Delivery - Financial Services,Pune,kavya.nair@demo-itservices.example,".NET,GenAI",24,2022-04-10
+Gaurav Raghavan,Associate,Cloud & Infrastructure,Chennai,gaurav.raghavan@demo-itservices.example,"GenAI,SAP",16,2024-02-14
+Anjali Kulkarni,Manager,Quality Engineering,Pune,anjali.kulkarni@demo-itservices.example,".NET,Python",50,2022-02-05
+Gaurav Menon,Lead,Delivery - Products & Resources,Pune,gaurav.menon@demo-itservices.example,"Cloud (AWS/Azure),GenAI",36,2020-08-31
+Sanjay Rao,Associate,Cloud & Infrastructure,Pune,sanjay.rao@demo-itservices.example,"Data Engineering,GenAI",16,2022-08-11
+Sneha Tiwari,Senior Associate,Cloud & Infrastructure,Chennai,sneha.tiwari@demo-itservices.example,"Java,QA Automation",24,2024-04-21
+Siddharth Bose,Senior Manager,Delivery - Healthcare,Pune,siddharth.bose@demo-itservices.example,"DevOps,QA Automation",64,2020-02-16
+Tanvi Nair,Senior Associate,Delivery - CMT,Bhopal,tanvi.nair@demo-itservices.example,".NET,Data Engineering",24,2020-09-24
+Rohan Bose,Lead,Delivery - Products & Resources,Chennai,rohan.bose@demo-itservices.example,"DevOps,Data Engineering",36,2019-11-25
+Manish Deshmukh,Manager,Delivery - CMT,Chennai,manish.deshmukh@demo-itservices.example,"GenAI,Salesforce",50,2019-05-28
+Rohan Joshi,Senior Associate,Delivery - Products & Resources,Bhopal,rohan.joshi@demo-itservices.example,"Python,Data Engineering",24,2020-02-08
+Ishaan Chauhan,Associate,Delivery - Products & Resources,Bhopal,ishaan.chauhan@demo-itservices.example,"Java,QA Automation",16,2019-08-18
+Riya Rao,Senior Associate,Delivery - Healthcare,Bhopal,riya.rao@demo-itservices.example,"Salesforce,Data Engineering",24,2025-05-07
+Diya Patel,Associate,Quality Engineering,Chennai,diya.patel@demo-itservices.example,"DevOps,SAP",16,2024-07-31
+Siddharth Joshi,Senior Associate,Delivery - Products & Resources,Chennai,siddharth.joshi@demo-itservices.example,"Cloud (AWS/Azure),Java",24,2024-03-20
+Riya Deshmukh,Senior Associate,Delivery - Financial Services,Chennai,riya.deshmukh@demo-itservices.example,"QA Automation,Cloud (AWS/Azure)",24,2023-10-04
+Pooja Chauhan,Manager,Delivery - Healthcare,Chennai,pooja.chauhan@demo-itservices.example,"GenAI,Python",50,2021-08-29
+Suresh Tiwari,Associate,Data & AI,Chennai,suresh.tiwari@demo-itservices.example,"Java,Data Engineering",16,2022-01-29
+Aarav Tiwari,Manager,Cloud & Infrastructure,Pune,aarav.tiwari@demo-itservices.example,"Java,GenAI",50,2022-03-18
+Kavya Krishnan,Lead,Delivery - Healthcare,Pune,kavya.krishnan@demo-itservices.example,"SAP,Cloud (AWS/Azure)",36,2020-07-14
+Aditya Gupta,Lead,Delivery - Financial Services,Pune,aditya.gupta@demo-itservices.example,"QA Automation,.NET",36,2020-01-05
+Riya Singh,Lead,Delivery - Healthcare,Bhopal,riya.singh@demo-itservices.example,".NET,Salesforce",36,2023-02-07
+Swati Mishra,Manager,Cloud & Infrastructure,Bhopal,swati.mishra@demo-itservices.example,"Cloud (AWS/Azure),GenAI",50,2022-04-23
+Yash Iyer,Associate,Delivery - Healthcare,Pune,yash.iyer@demo-itservices.example,"Data Engineering,Salesforce",16,2023-02-07
+Karan Pillai,Associate,Quality Engineering,Bhopal,karan.pillai@demo-itservices.example,"GenAI,QA Automation",16,2021-12-09
+Anjali Sable,Senior Manager,Delivery - Financial Services,Pune,anjali.sable@demo-itservices.example,"SAP,GenAI",64,2019-04-13
+Nandini Singh,Manager,Delivery - Healthcare,Pune,nandini.singh@demo-itservices.example,"Python,GenAI",50,2022-05-22
+Divya Nair,Associate,Delivery - Financial Services,Chennai,divya.nair@demo-itservices.example,"GenAI,Python",16,2020-02-03
+Sneha Agarwal,Associate,Delivery - CMT,Chennai,sneha.agarwal@demo-itservices.example,"Salesforce,Data Engineering",16,2025-08-02
+Siddharth Desai,Lead,Cloud & Infrastructure,Chennai,siddharth.desai@demo-itservices.example,"DevOps,Data Engineering",36,2022-02-19
+Aditya Raghavan,Senior Associate,Delivery - CMT,Chennai,aditya.raghavan@demo-itservices.example,"SAP,QA Automation",24,2020-02-11
+Deepak Agarwal,Manager,Data & AI,Chennai,deepak.agarwal@demo-itservices.example,"Java,Data Engineering",50,2022-02-04
+Priya Nair,Senior Manager,Cloud & Infrastructure,Chennai,priya.nair@demo-itservices.example,"Python,SAP",64,2025-09-11
+Vivaan Verma,Lead,Delivery - Healthcare,Bhopal,vivaan.verma@demo-itservices.example,"DevOps,SAP",36,2019-10-09
+Nandini Kulkarni,Senior Associate,Cloud & Infrastructure,Bhopal,nandini.kulkarni@demo-itservices.example,"QA Automation,.NET",24,2025-09-07
+Aarav Menon,Manager,Delivery - Healthcare,Bhopal,aarav.menon@demo-itservices.example,"Salesforce,Cloud (AWS/Azure)",50,2020-12-15
+Nikhil Deshmukh,Manager,Delivery - Healthcare,Bhopal,nikhil.deshmukh@demo-itservices.example,"QA Automation,SAP",50,2025-08-08
+Vikram Sharma,Associate,Delivery - Financial Services,Bhopal,vikram.sharma@demo-itservices.example,"Data Engineering,Salesforce",16,2020-04-10
+Tanvi Rao,Senior Associate,Delivery - Financial Services,Chennai,tanvi.rao@demo-itservices.example,"Salesforce,SAP",24,2019-06-27
+Swati Gupta,Senior Associate,Delivery - Financial Services,Bhopal,swati.gupta@demo-itservices.example,"GenAI,Data Engineering",24,2023-10-13
+Ishaan Bose,Lead,Delivery - CMT,Bhopal,ishaan.bose@demo-itservices.example,"Python,QA Automation",36,2025-10-27
+Siddharth Iyer,Associate,Quality Engineering,Pune,siddharth.iyer@demo-itservices.example,"DevOps,Salesforce",16,2022-08-24
+Yash Mishra,Senior Associate,Delivery - Financial Services,Pune,yash.mishra@demo-itservices.example,"Python,Salesforce",24,2021-05-30
+Harsh Chauhan,Manager,Finance,Chennai,harsh.chauhan@demo-itservices.example,"GenAI,Data Engineering",50,2023-08-31
+Ishaan Singh,Senior Associate,Sales & Pre-sales,Chennai,ishaan.singh@demo-itservices.example,"QA Automation,.NET",24,2024-04-26
+Rohan Iyer,Lead,HR,Chennai,rohan.iyer@demo-itservices.example,"Python,QA Automation",36,2020-06-16
+Nandini Verma,Senior Associate,Sales & Pre-sales,Pune,nandini.verma@demo-itservices.example,"QA Automation,Python",24,2023-08-10
+Suresh Deshmukh,Senior Manager,Finance,Pune,suresh.deshmukh@demo-itservices.example,"Java,Cloud (AWS/Azure)",64,2025-09-25
+Shruti Rao,Associate,Sales & Pre-sales,Bhopal,shruti.rao@demo-itservices.example,".NET,GenAI",16,2021-07-07
+Nandini Rao,Associate,Finance,Pune,nandini.rao@demo-itservices.example,"SAP,Data Engineering",16,2025-04-16
+Meera Sharma,Associate,Sales & Pre-sales,Chennai,meera.sharma@demo-itservices.example,"QA Automation,DevOps",16,2019-01-26
+Diya Reddy,Senior Associate,Finance,Bhopal,diya.reddy@demo-itservices.example,".NET,Java",24,2020-01-11
+Swati Kulkarni,Senior Associate,Finance,Chennai,swati.kulkarni@demo-itservices.example,".NET,QA Automation",24,2022-06-30
+Vikram Tiwari,Senior Associate,HR,Bhopal,vikram.tiwari@demo-itservices.example,".NET,Java",24,2019-12-01
+Harsh Bose,Senior Associate,Finance,Chennai,harsh.bose@demo-itservices.example,"SAP,Salesforce",24,2020-04-11
+Suresh Desai,Associate,Sales & Pre-sales,Pune,suresh.desai@demo-itservices.example,"DevOps,GenAI",16,2024-11-28
+Shruti Verma,Associate,Sales & Pre-sales,Bhopal,shruti.verma@demo-itservices.example,"Java,SAP",16,2022-05-19
+Neha Reddy,Lead,Finance,Chennai,neha.reddy@demo-itservices.example,"Python,Java",36,2024-07-30

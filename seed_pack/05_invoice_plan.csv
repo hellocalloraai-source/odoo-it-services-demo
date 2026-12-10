@@ -1,0 +1,65 @@
+number,project,customer,currency,basis,invoice_date,due_date,amount_untaxed,target_state
+INV/2026/0001,Core Banking Modernization,Northbridge Bank,USD,Timesheet,2026-07-31,2026-09-14,120960.0,paid
+INV/2026/0002,Core Banking Modernization,Northbridge Bank,USD,Timesheet,2026-08-31,2026-10-15,125438.4,paid
+INV/2026/0003,Core Banking Modernization,Northbridge Bank,USD,Timesheet,2026-09-30,2026-11-14,132713.6,overdue
+INV/2026/0004,Core Banking Modernization,Northbridge Bank,USD,Timesheet,2026-10-31,2026-12-15,138480.0,open_not_due
+INV/2026/0005,Core Banking Modernization,Northbridge Bank,USD,Timesheet,2026-11-30,2027-01-14,129977.6,open_not_due
+INV/2026/0006,Fraud Analytics Platform,Northbridge Bank,USD,Milestone: Kickoff 20%,2026-07-20,2026-08-19,104000.0,paid
+INV/2026/0007,Fraud Analytics Platform,Northbridge Bank,USD,Milestone: Design sign-off 30%,2026-09-03,2026-10-03,156000.0,paid
+INV/2026/0008,Fraud Analytics Platform,Northbridge Bank,USD,Milestone: UAT 30%,2026-11-02,2026-12-02,156000.0,paid
+INV/2026/0009,Customer 360 Data Lake,Northbridge Bank,USD,Timesheet,2026-08-31,2026-10-15,52041.2,overdue
+INV/2026/0010,Customer 360 Data Lake,Northbridge Bank,USD,Timesheet,2026-09-30,2026-11-14,56718.0,paid
+INV/2026/0011,Customer 360 Data Lake,Northbridge Bank,USD,Timesheet,2026-10-31,2026-12-15,59008.8,open_not_due
+INV/2026/0012,Customer 360 Data Lake,Northbridge Bank,USD,Timesheet,2026-11-30,2027-01-14,54796.8,open_not_due
+INV/2026/0013,Claims Automation (GenAI),Aurelia Insurance Group,GBP,Milestone: Kickoff 20%,2026-07-13,2026-08-12,96380.0,paid
+INV/2026/0014,Claims Automation (GenAI),Aurelia Insurance Group,GBP,Milestone: Design sign-off 30%,2026-08-27,2026-09-26,144570.0,paid
+INV/2026/0015,Claims Automation (GenAI),Aurelia Insurance Group,GBP,Milestone: UAT 30%,2026-10-26,2026-11-25,144570.0,paid
+INV/2026/0016,Policy Admin Support,Aurelia Insurance Group,GBP,Monthly retainer,2026-07-28,2026-08-27,37920.0,paid
+INV/2026/0017,Policy Admin Support,Aurelia Insurance Group,GBP,Monthly retainer,2026-08-28,2026-09-27,37920.0,paid
+INV/2026/0018,Policy Admin Support,Aurelia Insurance Group,GBP,Monthly retainer,2026-09-28,2026-10-28,37920.0,overdue
+INV/2026/0019,Policy Admin Support,Aurelia Insurance Group,GBP,Monthly retainer,2026-10-28,2026-11-27,37920.0,paid
+INV/2026/0020,Policy Admin Support,Aurelia Insurance Group,GBP,Monthly retainer,2026-11-28,2026-12-28,37920.0,open_not_due
+INV/2026/0021,Regulatory Reporting Suite,Helvetia Retail Credit,EUR,Timesheet,2026-08-31,2026-10-15,33282.66,paid
+INV/2026/0022,Regulatory Reporting Suite,Helvetia Retail Credit,EUR,Timesheet,2026-09-30,2026-11-14,41374.98,paid
+INV/2026/0023,Regulatory Reporting Suite,Helvetia Retail Credit,EUR,Timesheet,2026-10-31,2026-12-15,43786.85,open_not_due
+INV/2026/0024,Regulatory Reporting Suite,Helvetia Retail Credit,EUR,Timesheet,2026-11-30,2027-01-14,44306.1,open_not_due
+INV/2026/0025,EHR Integration Program,MediCore Health Systems,USD,Timesheet,2026-07-31,2026-09-14,99474.0,paid
+INV/2026/0026,EHR Integration Program,MediCore Health Systems,USD,Timesheet,2026-08-31,2026-10-15,100670.0,paid
+INV/2026/0027,EHR Integration Program,MediCore Health Systems,USD,Timesheet,2026-09-30,2026-11-14,107165.6,paid
+INV/2026/0028,EHR Integration Program,MediCore Health Systems,USD,Timesheet,2026-10-31,2026-12-15,112424.4,open_not_due
+INV/2026/0029,EHR Integration Program,MediCore Health Systems,USD,Timesheet,2026-11-30,2027-01-14,102468.4,open_not_due
+INV/2026/0030,Patient Portal Revamp,MediCore Health Systems,USD,Milestone: Kickoff 20%,2026-08-17,2026-09-16,68000.0,paid
+INV/2026/0031,Patient Portal Revamp,MediCore Health Systems,USD,Milestone: Design sign-off 30%,2026-09-25,2026-10-25,102000.0,paid
+INV/2026/0032,Patient Portal Revamp,MediCore Health Systems,USD,Milestone: UAT 30%,2026-11-16,2026-12-16,102000.0,open_not_due
+INV/2026/0033,Hospital ERP Migration,Sanjeevani Hospitals,INR,Milestone: Kickoff 20%,2026-07-13,2026-08-12,5040000.0,paid
+INV/2026/0034,Hospital ERP Migration,Sanjeevani Hospitals,INR,Milestone: Design sign-off 30%,2026-08-25,2026-09-24,7560000.0,paid
+INV/2026/0035,Hospital ERP Migration,Sanjeevani Hospitals,INR,Milestone: UAT 30%,2026-10-21,2026-11-20,7560000.0,disputed
+INV/2026/0036,Hospital ERP Migration,Sanjeevani Hospitals,INR,Milestone: Go-live 20%,2026-12-04,2027-01-03,5040000.0,open_not_due
+INV/2026/0037,Clinical Trials Data Hub,PharmaNova Labs,GBP,Timesheet,2026-08-31,2026-10-15,32516.4,paid
+INV/2026/0038,Clinical Trials Data Hub,PharmaNova Labs,GBP,Timesheet,2026-09-30,2026-11-14,31232.18,paid
+INV/2026/0039,Clinical Trials Data Hub,PharmaNova Labs,GBP,Timesheet,2026-10-31,2026-12-15,31459.06,open_not_due
+INV/2026/0040,Clinical Trials Data Hub,PharmaNova Labs,GBP,Timesheet,2026-11-30,2027-01-14,28945.6,open_not_due
+INV/2026/0041,Pipeline Monitoring IoT,TerraFuel Energy,USD,Timesheet,2026-07-31,2026-09-14,29536.0,paid
+INV/2026/0042,Pipeline Monitoring IoT,TerraFuel Energy,USD,Timesheet,2026-08-31,2026-10-15,57004.0,paid
+INV/2026/0043,Pipeline Monitoring IoT,TerraFuel Energy,USD,Timesheet,2026-09-30,2026-11-14,61298.0,paid
+INV/2026/0044,Pipeline Monitoring IoT,TerraFuel Energy,USD,Timesheet,2026-10-31,2026-12-15,60970.0,open_not_due
+INV/2026/0045,Pipeline Monitoring IoT,TerraFuel Energy,USD,Timesheet,2026-11-30,2027-01-14,56006.0,open_not_due
+INV/2026/0046,Smart Factory Analytics,Kestrel Manufacturing,EUR,Milestone: Kickoff 20%,2026-08-24,2026-09-23,51520.0,paid
+INV/2026/0047,Smart Factory Analytics,Kestrel Manufacturing,EUR,Milestone: Design sign-off 30%,2026-10-06,2026-11-05,77280.0,paid
+INV/2026/0048,Smart Factory Analytics,Kestrel Manufacturing,EUR,Milestone: UAT 30%,2026-12-02,2027-01-01,77280.0,open_not_due
+INV/2026/0049,Omnichannel Retail Platform,BharatMart Retail,INR,Timesheet,2026-07-31,2026-09-14,4671744.0,paid
+INV/2026/0050,Omnichannel Retail Platform,BharatMart Retail,INR,Timesheet,2026-08-31,2026-10-15,4637774.4,paid
+INV/2026/0051,Omnichannel Retail Platform,BharatMart Retail,INR,Timesheet,2026-09-30,2026-11-14,4945819.2,paid
+INV/2026/0052,Omnichannel Retail Platform,BharatMart Retail,INR,Timesheet,2026-10-31,2026-12-15,4857350.4,open_not_due
+INV/2026/0053,Omnichannel Retail Platform,BharatMart Retail,INR,Timesheet,2026-11-30,2027-01-14,4644124.8,open_not_due
+INV/2026/0054,Network Ops Automation,Skyline Telecom,USD,Monthly retainer,2026-07-28,2026-08-27,72000,paid
+INV/2026/0055,Network Ops Automation,Skyline Telecom,USD,Monthly retainer,2026-08-28,2026-09-27,72000,overdue
+INV/2026/0056,Network Ops Automation,Skyline Telecom,USD,Monthly retainer,2026-09-28,2026-10-28,72000,paid
+INV/2026/0057,Network Ops Automation,Skyline Telecom,USD,Monthly retainer,2026-10-28,2026-11-27,72000,paid
+INV/2026/0058,Network Ops Automation,Skyline Telecom,USD,Monthly retainer,2026-11-28,2026-12-28,72000,open_not_due
+INV/2026/0059,Streaming QA Automation,Lumen Broadcast,GBP,Timesheet,2026-09-30,2026-11-14,31572.82,disputed
+INV/2026/0060,Streaming QA Automation,Lumen Broadcast,GBP,Timesheet,2026-10-31,2026-12-15,34575.46,open_not_due
+INV/2026/0061,Streaming QA Automation,Lumen Broadcast,GBP,Timesheet,2026-11-30,2027-01-14,34510.04,open_not_due
+INV/2026/0062,Cloud Cost Optimization,Pinnacle Cloud Services,INR,Milestone: Kickoff 20%,2026-09-14,2026-10-14,2016000.0,paid
+INV/2026/0063,Cloud Cost Optimization,Pinnacle Cloud Services,INR,Milestone: Design sign-off 30%,2026-10-16,2026-11-15,3024000.0,paid
+INV/2026/0064,Cloud Cost Optimization,Pinnacle Cloud Services,INR,Milestone: UAT 30%,2026-11-27,2026-12-27,3024000.0,open_not_due

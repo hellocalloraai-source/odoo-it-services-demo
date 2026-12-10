@@ -1,0 +1,13 @@
+name,is_company,company_type,industry_note,country_id,city,email,phone,currency_note,payment_terms_days
+Northbridge Bank,1,company,Financial Services,United States,New York,ap@northbridgebank.example,+00 555 0100,USD,60
+Aurelia Insurance Group,1,company,Financial Services,United Kingdom,London,ap@aureliainsurancegroup.example,+00 555 0101,GBP,30
+Helvetia Retail Credit,1,company,Financial Services,Germany,Frankfurt,ap@helvetiaretailcredit.example,+00 555 0102,EUR,30
+MediCore Health Systems,1,company,Healthcare,United States,Boston,ap@medicorehealthsystems.example,+00 555 0103,USD,60
+Sanjeevani Hospitals,1,company,Healthcare,India,Chennai,ap@sanjeevanihospitals.example,+00 555 0104,INR,45
+PharmaNova Labs,1,company,Healthcare,United Kingdom,Cambridge,ap@pharmanovalabs.example,+00 555 0105,GBP,30
+TerraFuel Energy,1,company,Products & Resources,United States,Houston,ap@terrafuelenergy.example,+00 555 0106,USD,30
+Kestrel Manufacturing,1,company,Products & Resources,Germany,Stuttgart,ap@kestrelmanufacturing.example,+00 555 0107,EUR,30
+BharatMart Retail,1,company,Products & Resources,India,Mumbai,ap@bharatmartretail.example,+00 555 0108,INR,60
+Skyline Telecom,1,company,"Communications, Media & Tech",United States,Dallas,ap@skylinetelecom.example,+00 555 0109,USD,30
+Lumen Broadcast,1,company,"Communications, Media & Tech",United Kingdom,Manchester,ap@lumenbroadcast.example,+00 555 0110,GBP,60
+Pinnacle Cloud Services,1,company,"Communications, Media & Tech",India,Pune,ap@pinnaclecloudservices.example,+00 555 0111,INR,60
