@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_bank_guarantee" model="ir.sequence">
+        <field name="name">Bank Guarantee</field><field name="code">calerp.bank.guarantee</field>
+        <field name="prefix">BG/%(year)s/</field><field name="padding">4</field><field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_invoice_discounting" model="ir.sequence">
+        <field name="name">Invoice Discounting</field><field name="code">calerp.invoice.discounting</field>
+        <field name="prefix">IDISC/%(year)s/</field><field name="padding">4</field><field name="company_id" eval="False"/>
+    </record>
+</odoo>

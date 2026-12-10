@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="calerp_approval_rule_view_list" model="ir.ui.view">
+        <field name="name">calerp.approval.rule.list</field>
+        <field name="model">calerp.approval.rule</field>
+        <field name="arch" type="xml">
+            <list string="Approval Rules">
+                <field name="transaction"/>
+                <field name="based_on"/>
+                <field name="partner_id" optional="show"/>
+                <field name="product_id" optional="hide"/>
+                <field name="categ_id" optional="hide"/>
+                <field name="value"/>
+                <field name="applies_to_user_id" optional="show"/>
+                <field name="applies_to_group_id" optional="show"/>
+                <field name="approver_user_id"/>
+                <field name="approver_group_id"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+                <field name="active" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="calerp_approval_rule_view_form" model="ir.ui.view">
+        <field name="name">calerp.approval.rule.form</field>
+        <field name="model">calerp.approval.rule</field>
+        <field name="arch" type="xml">
+            <form string="Approval Rule">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name" string="Rule"/>
+                        <h1><field name="name" readonly="1" placeholder="Set the transaction and limit"/></h1>
+                    </div>
+                    <group>
+                        <group string="When">
+                            <field name="transaction"/>
+                            <field name="based_on"/>
+                            <field name="partner_id" invisible="based_on != 'customer_discount'"
+                                   required="based_on == 'customer_discount'"/>
+                            <field name="product_id" invisible="based_on != 'product_discount'"
+                                   required="based_on == 'product_discount'"/>
+                            <field name="categ_id" invisible="based_on != 'category_discount'"
+                                   required="based_on == 'category_discount'"/>
+                            <label for="value"/>
+                            <div class="o_row">
+                                <field name="value"/>
+                                <span invisible="based_on == 'grand_total'">%</span>
+                                <span invisible="based_on != 'grand_total'" class="text-muted">in company currency</span>
+                            </div>
+                            <field name="company_id" groups="base.group_multi_company" placeholder="All companies"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                        <group string="Who">
+                            <field name="applies_to_user_id" placeholder="Everyone"/>
+                            <field name="applies_to_group_id" placeholder="Everyone"/>
+                            <field name="approver_user_id"/>
+                            <field name="approver_group_id"/>
+                        </group>
+                    </group>
+                    <div class="text-muted small">
+                        Documents at or above the limit can only be confirmed by the approving user or a member of the
+                        approving group. Others can request approval from the document.
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="calerp_approval_rule_view_search" model="ir.ui.view">
+        <field name="name">calerp.approval.rule.search</field>
+        <field name="model">calerp.approval.rule</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="approver_user_id"/>
+                <field name="approver_group_id"/>
+                <filter name="sales" string="Sales" domain="[('transaction', 'in', ('sale.order', 'out_invoice'))]"/>
+                <filter name="purchase" string="Purchasing" domain="[('transaction', 'in', ('purchase.order', 'in_invoice'))]"/>
+                <separator/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="group_transaction" string="Transaction" context="{'group_by': 'transaction'}"/>
+                    <filter name="group_based_on" string="Based On" context="{'group_by': 'based_on'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_calerp_approval_rule" model="ir.actions.act_window">
+        <field name="name">Approval Rules</field>
+        <field name="res_model">calerp.approval.rule</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Set your first approval limit</p>
+            <p>For example: sales orders of 5,00,000 or more need the Sales Administrator's approval.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_calerp_approval_rule" name="Approval Rules" parent="calerp_base.menu_calerp_config"
+              action="action_calerp_approval_rule" sequence="10"/>
+</odoo>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="contract_view_list" model="ir.ui.view">
+        <field name="name">calerp.contract.list</field>
+        <field name="model">calerp.contract</field>
+        <field name="arch" type="xml">
+            <list string="Contracts" decoration-muted="status in ('inactive', 'cancelled')">
+                <field name="name"/>
+                <field name="title" optional="show"/>
+                <field name="party_type"/>
+                <field name="party_display"/>
+                <field name="date_start"/>
+                <field name="date_end"/>
+                <field name="status" widget="badge" decoration-success="status == 'active'"
+                       decoration-warning="status == 'unsigned'" decoration-muted="status in ('inactive', 'cancelled')"/>
+                <field name="fulfilment_status" widget="badge" optional="show"
+                       decoration-success="fulfilment_status == 'fulfilled'" decoration-danger="fulfilment_status == 'lapsed'"
+                       decoration-warning="fulfilment_status in ('unfulfilled', 'partial')"/>
+                <field name="user_id" widget="many2one_avatar_user" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="contract_view_form" model="ir.ui.view">
+        <field name="name">calerp.contract.form</field>
+        <field name="model">calerp.contract</field>
+        <field name="arch" type="xml">
+            <form string="Contract">
+                <header>
+                    <button name="action_submit" type="object" string="Submit" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_apply_template" type="object" string="Re-apply Template"
+                            invisible="state != 'draft' or not template_id"
+                            confirm="The terms will be replaced with the template's terms. Continue?"/>
+                    <button name="action_cancel" type="object" string="Cancel Contract" invisible="state == 'cancelled'"
+                            confirm="Cancel this contract?"/>
+                    <button name="action_reset_draft" type="object" string="Reset to Draft" invisible="state != 'cancelled'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,submitted"/>
+                </header>
+                <sheet>
+                    <widget name="web_ribbon" title="Active" bg_color="text-bg-success" invisible="status != 'active'"/>
+                    <widget name="web_ribbon" title="Unsigned" bg_color="text-bg-warning" invisible="status != 'unsigned'"/>
+                    <widget name="web_ribbon" title="Inactive" bg_color="text-bg-secondary" invisible="status != 'inactive'"/>
+                    <widget name="web_ribbon" title="Cancelled" bg_color="text-bg-danger" invisible="status != 'cancelled'"/>
+                    <div class="oe_title">
+                        <span class="text-muted"><field name="name" readonly="1"/></span>
+                        <h1><field name="title" placeholder="Contract title" readonly="state != 'draft'"/></h1>
+                    </div>
+                    <group>
+                        <group string="Party">
+                            <field name="party_type" readonly="state != 'draft'"/>
+                            <field name="partner_id" invisible="party_type == 'employee'" required="party_type != 'employee'"
+                                   readonly="state != 'draft'"/>
+                            <field name="employee_id" invisible="party_type != 'employee'" required="party_type == 'employee'"
+                                   readonly="state != 'draft'"/>
+                            <field name="document_ref" readonly="state != 'draft'"/>
+                            <field name="user_id"/>
+                        </group>
+                        <group string="Validity">
+                            <field name="date_start" readonly="state != 'draft'"/>
+                            <field name="date_end" readonly="state != 'draft'"/>
+                            <field name="status" invisible="1"/>
+                            <field name="template_id" readonly="state != 'draft'"/>
+                            <field name="company_id" groups="base.group_multi_company" readonly="state != 'draft'"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Terms" name="terms">
+                            <field name="contract_terms" readonly="state != 'draft'" placeholder="Contract terms..."/>
+                        </page>
+                        <page string="Signature" name="signature">
+                            <group>
+                                <group string="Signed by the party">
+                                    <field name="is_signed" readonly="state == 'cancelled'"/>
+                                    <field name="signee" required="is_signed" invisible="not is_signed"/>
+                                    <field name="signed_on" required="is_signed" invisible="not is_signed"/>
+                                </group>
+                                <group string="Signed for the company">
+                                    <field name="signed_by_company_id"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Fulfilment" name="fulfilment">
+                            <group>
+                                <group>
+                                    <field name="requires_fulfilment" readonly="state != 'draft'"/>
+                                    <field name="fulfilment_deadline" invisible="not requires_fulfilment" readonly="state != 'draft'"/>
+                                </group>
+                                <group invisible="not requires_fulfilment">
+                                    <field name="fulfilment_status"/>
+                                    <field name="fulfilment_progress" widget="progressbar"/>
+                                </group>
+                            </group>
+                            <field name="fulfilment_line_ids" invisible="not requires_fulfilment">
+                                <list editable="bottom" create="parent.state == 'draft'" delete="parent.state == 'draft'">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="requirement" readonly="parent.state != 'draft'"/>
+                                    <field name="fulfilled"/>
+                                    <field name="notes"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="contract_view_kanban" model="ir.ui.view">
+        <field name="name">calerp.contract.kanban</field>
+        <field name="model">calerp.contract</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="status" class="o_kanban_small_column" group_create="false" group_delete="false"
+                    records_draggable="false" sample="1">
+                <templates>
+                    <t t-name="card">
+                        <div class="d-flex justify-content-between">
+                            <field name="name" class="text-muted small"/>
+                            <field name="fulfilment_status" widget="badge" invisible="fulfilment_status == 'na'"/>
+                        </div>
+                        <field name="title" class="fw-bold"/>
+                        <field name="party_display"/>
+                        <div class="d-flex justify-content-between mt-2 small text-muted">
+                            <span><field name="date_start"/> – <field name="date_end"/></span>
+                            <field name="user_id" widget="many2one_avatar_user"/>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="contract_view_search" model="ir.ui.view">
+        <field name="name">calerp.contract.search</field>
+        <field name="model">calerp.contract</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="title"/>
+                <field name="party_display" string="Party"/>
+                <filter name="active_contracts" string="Active" domain="[('status', '=', 'active')]"/>
+                <filter name="unsigned" string="Unsigned" domain="[('status', '=', 'unsigned')]"/>
+                <filter name="expiring" string="Ending in 30 days"
+                        domain="[('status', '=', 'active'), ('date_end', '!=', False), ('date_end', '&lt;=', (context_today() + relativedelta(days=30)).strftime('%Y-%m-%d'))]"/>
+                <separator/>
+                <filter name="customers" string="Customers" domain="[('party_type', '=', 'customer')]"/>
+                <filter name="suppliers" string="Suppliers" domain="[('party_type', '=', 'supplier')]"/>
+                <filter name="employees" string="Employees" domain="[('party_type', '=', 'employee')]"/>
+                <separator/>
+                <filter name="lapsed" string="Fulfilment lapsed" domain="[('fulfilment_status', '=', 'lapsed')]"/>
+                <group>
+                    <filter name="group_status" string="Status" context="{'group_by': 'status'}"/>
+                    <filter name="group_party_type" string="Party Type" context="{'group_by': 'party_type'}"/>
+                    <filter name="group_user" string="Responsible" context="{'group_by': 'user_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_contract" model="ir.actions.act_window">
+        <field name="name">Contracts</field>
+        <field name="res_model">calerp.contract</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Record your first contract</p>
+            <p>Keep customer, supplier and employee contracts in one register, with signatures, validity dates and fulfilment checklists.</p>
+        </field>
+    </record>
+</odoo>

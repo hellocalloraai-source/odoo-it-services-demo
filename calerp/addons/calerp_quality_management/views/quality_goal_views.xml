@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="goal_view_list" model="ir.ui.view">
+        <field name="name">calerp.quality.goal.list</field>
+        <field name="model">calerp.quality.goal</field>
+        <field name="arch" type="xml">
+            <list string="Quality Goals">
+                <field name="name"/>
+                <field name="procedure_id"/>
+                <field name="frequency"/>
+                <field name="user_id" widget="many2one_avatar_user"/>
+                <field name="review_count" string="Reviews"/>
+            </list>
+        </field>
+    </record>
+    <record id="goal_view_form" model="ir.ui.view">
+        <field name="name">calerp.quality.goal.form</field>
+        <field name="model">calerp.quality.goal</field>
+        <field name="arch" type="xml">
+            <form string="Quality Goal">
+                <header>
+                    <button name="action_create_review" type="object" string="Start Review" class="btn-primary"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_reviews" type="object" class="oe_stat_button" icon="fa-check-square-o">
+                            <field name="review_count" widget="statinfo" string="Reviews"/>
+                        </button>
+                    </div>
+                    <div class="oe_title"><h1><field name="name" placeholder="e.g. Reduce customer returns"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="procedure_id"/>
+                            <field name="user_id"/>
+                        </group>
+                        <group string="Review schedule">
+                            <field name="frequency"/>
+                            <field name="weekday" invisible="frequency != 'weekly'"/>
+                            <field name="review_day" invisible="frequency not in ('monthly', 'quarterly')"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Objectives">
+                            <field name="objective_ids">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="name"/>
+                                    <field name="target"/>
+                                    <field name="uom_id"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="action_goal" model="ir.actions.act_window">
+        <field name="name">Quality Goals</field>
+        <field name="res_model">calerp.quality.goal</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Set your first quality goal</p>
+            <p>Goals hold measurable objectives. CalERP creates reviews for them on the schedule you choose.</p></field>
+    </record>
+</odoo>

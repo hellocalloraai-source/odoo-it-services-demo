@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="calerp_dashboard.Dashboard">
+        <div class="o_calerp_dashboard o_action">
+            <div class="o_calerp_dash_inner">
+                <header class="o_calerp_dash_header">
+                    <div>
+                        <p class="o_calerp_dash_date" t-esc="todayLabel"/>
+                        <h1 class="o_calerp_dash_title">
+                            <t t-esc="greeting"/><t t-if="state.data">, <t t-esc="state.data.user_name"/></t>
+                        </h1>
+                        <p class="o_calerp_dash_sub" t-if="state.data">
+                            <t t-esc="state.data.company_name"/>
+                        </p>
+                    </div>
+                    <button class="btn btn-secondary o_calerp_dash_refresh" t-on-click="() => this.load()"
+                            t-att-disabled="state.loading" aria-label="Refresh dashboard">
+                        <i class="fa fa-refresh" t-att-class="{'fa-spin': state.loading}" aria-hidden="true"/>
+                        <span class="ms-2">Refresh</span>
+                    </button>
+                </header>
+
+                <!-- Loading -->
+                <div t-if="state.loading and !state.data" class="o_calerp_dash_sections">
+                    <section class="o_calerp_dash_section" t-foreach="[1, 2]" t-as="s" t-key="s">
+                        <div class="o_calerp_skeleton o_calerp_skeleton_title"/>
+                        <div class="o_calerp_kpi_grid">
+                            <div class="o_calerp_kpi o_calerp_skeleton_card" t-foreach="[1, 2, 3, 4]" t-as="k" t-key="k">
+                                <div class="o_calerp_skeleton o_calerp_skeleton_line"/>
+                                <div class="o_calerp_skeleton o_calerp_skeleton_value"/>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Error -->
+                <div t-elif="state.error" class="o_calerp_dash_state" role="alert">
+                    <i class="fa fa-exclamation-circle" aria-hidden="true"/>
+                    <h2>The dashboard could not be loaded</h2>
+                    <p t-esc="state.error"/>
+                    <button class="btn btn-primary" t-on-click="() => this.load()">Try again</button>
+                </div>
+
+                <!-- Empty -->
+                <div t-elif="state.data and !state.data.sections.length" class="o_calerp_dash_state">
+                    <i class="fa fa-th-large" aria-hidden="true"/>
+                    <h2>Nothing to show yet</h2>
+                    <p>Your dashboard shows figures for the areas you have access to. Ask an administrator to give you access to Sales, Purchasing, Inventory, Accounting or Projects.</p>
+                </div>
+
+                <!-- Sections -->
+                <div t-elif="state.data" class="o_calerp_dash_sections">
+                    <section class="o_calerp_dash_section" t-foreach="state.data.sections" t-as="section" t-key="section.key">
+                        <h2 class="o_calerp_dash_section_title" t-esc="section.title"/>
+                        <div class="o_calerp_dash_section_body" t-att-class="{'has-chart': section.chart}">
+                            <div class="o_calerp_kpi_grid">
+                                <button type="button" t-foreach="section.kpis" t-as="kpi" t-key="kpi.key"
+                                        t-attf-class="o_calerp_kpi {{ kpi.tone ? 'o_calerp_kpi_' + kpi.tone : '' }}"
+                                        t-on-click="() => this.openKpi(kpi)"
+                                        t-att-aria-label="kpi.label + ': ' + kpi.display">
+                                    <span class="o_calerp_kpi_label" t-esc="kpi.label"/>
+                                    <span class="o_calerp_kpi_value" t-esc="kpi.display"/>
+                                    <span class="o_calerp_kpi_hint" t-if="kpi.hint" t-esc="kpi.hint"/>
+                                    <i t-if="kpi.tone" class="o_calerp_kpi_flag fa fa-circle" aria-hidden="true"/>
+                                </button>
+                            </div>
+                            <CalerpRevenueChart t-if="section.chart" chart="section.chart"
+                                                onOpen="(point) => this.openMonth(section.chart.model, point)"/>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </t>
+
+    <t t-name="calerp_dashboard.RevenueChart">
+        <figure class="o_calerp_chart">
+            <figcaption class="o_calerp_chart_title" t-esc="props.chart.title"/>
+            <div class="o_calerp_chart_canvas">
+                <svg t-att-viewBox="'0 0 ' + width + ' ' + height" preserveAspectRatio="none" role="img"
+                     t-att-aria-label="props.chart.title">
+                    <line t-att-x1="pad.left" t-att-x2="width - pad.right" t-att-y1="baseline" t-att-y2="baseline"
+                          class="o_calerp_chart_axis"/>
+                    <t t-foreach="bars" t-as="bar" t-key="bar.key">
+                        <path t-if="bar.path" t-att-d="bar.path"
+                              t-attf-class="o_calerp_chart_bar {{ state.hover === bar.index ? 'is-hover' : '' }}"/>
+                        <text t-att-x="bar.cx" t-att-y="height - 8" text-anchor="middle" class="o_calerp_chart_label"
+                              t-esc="bar.label"/>
+                        <rect t-att-x="bar.hitX" t-att-y="0" t-att-width="bar.hitW" t-att-height="baseline"
+                              class="o_calerp_chart_hit" tabindex="0"
+                              t-att-aria-label="bar.label + ': ' + bar.display"
+                              t-on-mouseenter="() => state.hover = bar.index"
+                              t-on-mouseleave="() => state.hover = null"
+                              t-on-focus="() => state.hover = bar.index"
+                              t-on-blur="() => state.hover = null"
+                              t-on-click="() => props.onOpen(bar)"/>
+                    </t>
+                </svg>
+                <div t-if="state.hover !== null" class="o_calerp_chart_tip"
+                     t-attf-style="left: {{ (bars[state.hover].cx / width) * 100 }}%;">
+                    <span class="o_calerp_chart_tip_label" t-esc="bars[state.hover].label"/>
+                    <span class="o_calerp_chart_tip_value" t-esc="bars[state.hover].display"/>
+                </div>
+                <p t-if="isEmpty" class="o_calerp_chart_empty">No posted invoices in the last six months.</p>
+            </div>
+        </figure>
+    </t>
+</templates>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_contract" model="ir.actions.report">
+        <field name="name">Contract</field>
+        <field name="model">calerp.contract</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">calerp_contracts.report_contract</field>
+        <field name="report_file">calerp_contracts.report_contract</field>
+        <field name="print_report_name">'Contract - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_calerp_contract"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_contract">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2 t-out="o.title or o.name"/>
+                        <div class="row mb-4">
+                            <div class="col-6">
+                                <strong>Reference</strong><div t-field="o.name"/>
+                                <strong>Party</strong><div t-out="o.party_display"/>
+                            </div>
+                            <div class="col-6">
+                                <strong>Valid</strong>
+                                <div><span t-field="o.date_start"/> to <span t-field="o.date_end"/></div>
+                                <strong>Status</strong><div t-field="o.status"/>
+                            </div>
+                        </div>
+                        <div t-field="o.contract_terms"/>
+                        <t t-if="o.requires_fulfilment and o.fulfilment_line_ids">
+                            <h4 class="mt-4">Fulfilment requirements</h4>
+                            <table class="table table-sm">
+                                <thead><tr><th>Requirement</th><th class="text-end">Fulfilled</th></tr></thead>
+                                <tbody>
+                                    <tr t-foreach="o.fulfilment_line_ids" t-as="l">
+                                        <td t-out="l.requirement"/>
+                                        <td class="text-end"><t t-if="l.fulfilled">Yes</t><t t-else="">No</t></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </t>
+                        <div class="row mt-5">
+                            <div class="col-6">
+                                <strong>For <span t-field="o.company_id.name"/></strong>
+                                <div class="mt-4" t-out="o.signed_by_company_id.name or '____________________'"/>
+                            </div>
+                            <div class="col-6">
+                                <strong>For the party</strong>
+                                <div class="mt-4" t-out="o.signee or '____________________'"/>
+                                <div t-if="o.signed_on" t-field="o.signed_on"/>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

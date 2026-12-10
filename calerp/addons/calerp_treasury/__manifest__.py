@@ -1,0 +1,22 @@
+{
+    "name": "CalERP Treasury",
+    "summary": "Bank guarantees register and invoice discounting (receivables financing) with disbursement and settlement entries",
+    "version": "19.0.1.0.0",
+    "category": "CalERP/Accounting",
+    "author": "Callora",
+    "website": "https://callora.co.in",
+    "license": "LGPL-3",
+    "depends": ["calerp_base", "account", "sale", "purchase"],
+    "data": [
+        "security/ir.model.access.csv",
+        "security/treasury_security.xml",
+        "data/ir_sequence.xml",
+        "data/ir_cron.xml",
+        "views/bank_guarantee_views.xml",
+        "views/invoice_discounting_views.xml",
+        "views/account_move_views.xml",
+        "views/menus.xml",
+    ],
+    "installable": True,
+    "application": False,
+}

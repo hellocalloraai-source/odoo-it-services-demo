@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="contract_template_view_list" model="ir.ui.view">
+        <field name="name">calerp.contract.template.list</field>
+        <field name="model">calerp.contract.template</field>
+        <field name="arch" type="xml">
+            <list string="Contract Templates">
+                <field name="name"/>
+                <field name="requires_fulfilment"/>
+            </list>
+        </field>
+    </record>
+    <record id="contract_template_view_form" model="ir.ui.view">
+        <field name="name">calerp.contract.template.form</field>
+        <field name="model">calerp.contract.template</field>
+        <field name="arch" type="xml">
+            <form string="Contract Template">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title"><h1><field name="name" placeholder="e.g. Annual maintenance agreement"/></h1></div>
+                    <field name="active" invisible="1"/>
+                    <notebook>
+                        <page string="Terms" name="terms">
+                            <field name="contract_terms" placeholder="Write the contract terms. Use {{ object.partner_id.name }} for the party's name."/>
+                        </page>
+                        <page string="Fulfilment" name="fulfilment">
+                            <group><field name="requires_fulfilment"/></group>
+                            <field name="fulfilment_line_ids" invisible="not requires_fulfilment">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="requirement"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_contract_template" model="ir.actions.act_window">
+        <field name="name">Contract Templates</field>
+        <field name="res_model">calerp.contract.template</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- CalERP document layout: based on Odoo's "Light" layout with a brand rule,
+         tabular numbers and a quieter footer. Selectable in Settings > Document Layout. -->
+    <template id="external_layout_calerp" inherit_id="web.external_layout_standard" primary="True" name="CalERP layout">
+        <xpath expr="//div[starts-with(@t-attf-class, 'header')]" position="attributes">
+            <attribute name="t-attf-class">header o_company_#{company.id}_layout o_calerp_report_header</attribute>
+        </xpath>
+        <xpath expr="//div[starts-with(@t-attf-class, 'article')]" position="attributes">
+            <attribute name="t-attf-class">article o_report_layout_standard o_report_layout_calerp o_table_standard o_company_#{company.id}_layout o_snail_mail {{'o_report_layout_background' if company.layout_background != 'Blank' else ''}}</attribute>
+        </xpath>
+        <xpath expr="//div[starts-with(@t-attf-class, 'footer')]" position="attributes">
+            <attribute name="t-attf-class">footer o_company_#{company.id}_layout o_calerp_report_footer {{report_type != 'pdf' and 'mt-auto'}}</attribute>
+        </xpath>
+    </template>
+</odoo>

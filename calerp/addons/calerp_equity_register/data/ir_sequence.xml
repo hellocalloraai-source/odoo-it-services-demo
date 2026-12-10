@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_share_transfer" model="ir.sequence">
+        <field name="name">Share Transfer</field><field name="code">calerp.share.transfer</field>
+        <field name="prefix">SHT/%(year)s/</field><field name="padding">4</field><field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_shareholder_folio" model="ir.sequence">
+        <field name="name">Shareholder Folio</field><field name="code">calerp.shareholder.folio</field>
+        <field name="prefix">FOLIO-</field><field name="padding">5</field><field name="company_id" eval="False"/>
+    </record>
+</odoo>

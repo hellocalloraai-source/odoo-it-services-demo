@@ -1,0 +1,19 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_contract_sales,contract sales,model_calerp_contract,sales_team.group_sale_salesman_all_leads,1,1,1,0
+access_contract_sales_mgr,contract sales manager,model_calerp_contract,sales_team.group_sale_manager,1,1,1,1
+access_contract_purchase,contract purchase,model_calerp_contract,purchase.group_purchase_user,1,1,1,0
+access_contract_purchase_mgr,contract purchase manager,model_calerp_contract,purchase.group_purchase_manager,1,1,1,1
+access_contract_hr,contract hr,model_calerp_contract,hr.group_hr_user,1,1,1,1
+access_contract_calerp,contract calerp manager,model_calerp_contract,calerp_base.group_calerp_manager,1,1,1,1
+access_contract_ful_sales,contract req sales,model_calerp_contract_fulfilment,sales_team.group_sale_salesman_all_leads,1,1,1,1
+access_contract_ful_purchase,contract req purchase,model_calerp_contract_fulfilment,purchase.group_purchase_user,1,1,1,1
+access_contract_ful_hr,contract req hr,model_calerp_contract_fulfilment,hr.group_hr_user,1,1,1,1
+access_contract_ful_calerp,contract req calerp,model_calerp_contract_fulfilment,calerp_base.group_calerp_manager,1,1,1,1
+access_contract_tmpl_user,contract template user,model_calerp_contract_template,base.group_user,1,0,0,0
+access_contract_tmpl_sales_mgr,contract template sales mgr,model_calerp_contract_template,sales_team.group_sale_manager,1,1,1,1
+access_contract_tmpl_purchase_mgr,contract template purchase mgr,model_calerp_contract_template,purchase.group_purchase_manager,1,1,1,1
+access_contract_tmpl_calerp,contract template calerp,model_calerp_contract_template,calerp_base.group_calerp_manager,1,1,1,1
+access_contract_tmpl_line_user,contract template line user,model_calerp_contract_template_line,base.group_user,1,0,0,0
+access_contract_tmpl_line_sales_mgr,contract template line sales mgr,model_calerp_contract_template_line,sales_team.group_sale_manager,1,1,1,1
+access_contract_tmpl_line_purchase_mgr,contract template line purchase mgr,model_calerp_contract_template_line,purchase.group_purchase_manager,1,1,1,1
+access_contract_tmpl_line_calerp,contract template line calerp,model_calerp_contract_template_line,calerp_base.group_calerp_manager,1,1,1,1

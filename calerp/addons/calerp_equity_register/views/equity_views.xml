@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Share types -->
+    <record id="share_type_view_list" model="ir.ui.view">
+        <field name="name">calerp.share.type.list</field>
+        <field name="model">calerp.share.type</field>
+        <field name="arch" type="xml">
+            <list editable="bottom"><field name="name"/><field name="description"/></list>
+        </field>
+    </record>
+    <record id="action_share_type" model="ir.actions.act_window">
+        <field name="name">Share Types</field>
+        <field name="res_model">calerp.share.type</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- Shareholders -->
+    <record id="shareholder_view_list" model="ir.ui.view">
+        <field name="name">calerp.shareholder.list</field>
+        <field name="model">calerp.shareholder</field>
+        <field name="arch" type="xml">
+            <list string="Shareholders">
+                <field name="folio_no"/>
+                <field name="partner_id"/>
+                <field name="total_shares" sum="Total"/>
+                <field name="total_amount" sum="Total"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+    <record id="shareholder_view_form" model="ir.ui.view">
+        <field name="name">calerp.shareholder.form</field>
+        <field name="model">calerp.shareholder</field>
+        <field name="arch" type="xml">
+            <form string="Shareholder">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_ledger" type="object" class="oe_stat_button" icon="fa-book">
+                            <field name="transfer_count" widget="statinfo" string="Ledger"/>
+                        </button>
+                    </div>
+                    <div class="oe_title"><span class="text-muted"><field name="folio_no" readonly="1"/></span>
+                        <h1><field name="partner_id" placeholder="Shareholder"/></h1></div>
+                    <group>
+                        <group><field name="total_shares"/><field name="total_amount"/><field name="currency_id" invisible="1"/></group>
+                        <group><field name="company_id" groups="base.group_multi_company"/></group>
+                    </group>
+                    <separator string="Holdings"/>
+                    <field name="holding_ids">
+                        <list>
+                            <field name="share_type_id"/>
+                            <field name="from_no"/>
+                            <field name="to_no"/>
+                            <field name="no_of_shares" sum="Total"/>
+                            <field name="rate"/>
+                            <field name="amount" sum="Total"/>
+                            <field name="currency_id" column_invisible="True"/>
+                        </list>
+                    </field>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="action_shareholder" model="ir.actions.act_window">
+        <field name="name">Shareholders</field>
+        <field name="res_model">calerp.shareholder</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Add your first shareholder</p>
+            <p>Then record share issues, buy-backs and transfers. Holdings update automatically.</p></field>
+    </record>
+
+    <!-- Share register (all holdings) -->
+    <record id="share_holding_view_list" model="ir.ui.view">
+        <field name="name">calerp.share.holding.list</field>
+        <field name="model">calerp.share.holding</field>
+        <field name="arch" type="xml">
+            <list string="Share Register" create="false" edit="false" delete="false">
+                <field name="shareholder_id"/>
+                <field name="share_type_id"/>
+                <field name="from_no"/>
+                <field name="to_no"/>
+                <field name="no_of_shares" sum="Total"/>
+                <field name="rate"/>
+                <field name="amount" sum="Total"/>
+                <field name="currency_id" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+    <record id="share_holding_view_pivot" model="ir.ui.view">
+        <field name="name">calerp.share.holding.pivot</field>
+        <field name="model">calerp.share.holding</field>
+        <field name="arch" type="xml">
+            <pivot string="Share Register">
+                <field name="shareholder_id" type="row"/>
+                <field name="share_type_id" type="col"/>
+                <field name="no_of_shares" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="action_share_holding" model="ir.actions.act_window">
+        <field name="name">Share Register</field>
+        <field name="res_model">calerp.share.holding</field>
+        <field name="view_mode">list,pivot</field>
+    </record>
+
+    <!-- Transfers -->
+    <record id="share_transfer_view_list" model="ir.ui.view">
+        <field name="name">calerp.share.transfer.list</field>
+        <field name="model">calerp.share.transfer</field>
+        <field name="arch" type="xml">
+            <list string="Share Transfers" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="date"/>
+                <field name="transfer_type"/>
+                <field name="from_shareholder_id"/>
+                <field name="to_shareholder_id"/>
+                <field name="share_type_id"/>
+                <field name="from_no"/>
+                <field name="to_no"/>
+                <field name="no_of_shares" sum="Total"/>
+                <field name="amount" sum="Total"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'"/>
+            </list>
+        </field>
+    </record>
+    <record id="share_transfer_view_form" model="ir.ui.view">
+        <field name="name">calerp.share.transfer.form</field>
+        <field name="model">calerp.share.transfer</field>
+        <field name="arch" type="xml">
+            <form string="Share Transfer">
+                <header>
+                    <button name="action_confirm" type="object" string="Confirm" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_cancel" type="object" string="Cancel" invisible="state != 'done'"
+                            confirm="The journal entry will be reversed and the register updated. Continue?"/>
+                    <button name="action_draft" type="object" string="Reset to Draft" invisible="state != 'cancelled'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group string="Transfer">
+                            <field name="transfer_type" widget="radio" readonly="state != 'draft'"/>
+                            <field name="date" readonly="state != 'draft'"/>
+                            <field name="from_shareholder_id" invisible="transfer_type == 'issue'"
+                                   required="transfer_type != 'issue'" readonly="state != 'draft'"/>
+                            <field name="to_shareholder_id" invisible="transfer_type == 'purchase'"
+                                   required="transfer_type != 'purchase'" readonly="state != 'draft'"/>
+                        </group>
+                        <group string="Shares">
+                            <field name="share_type_id" readonly="state != 'draft'"/>
+                            <field name="from_no" readonly="state != 'draft'"/>
+                            <field name="no_of_shares" readonly="state != 'draft'"/>
+                            <field name="to_no" readonly="state != 'draft'"/>
+                            <field name="rate" readonly="state != 'draft'"/>
+                            <field name="amount"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                        <group string="Accounting" invisible="transfer_type == 'transfer'">
+                            <field name="equity_account_id" required="transfer_type != 'transfer'" readonly="state != 'draft'"/>
+                            <field name="journal_id" required="transfer_type != 'transfer'" readonly="state != 'draft'"/>
+                            <field name="move_id" invisible="not move_id"/>
+                            <field name="company_id" groups="base.group_multi_company" readonly="state != 'draft'"/>
+                        </group>
+                    </group>
+                    <field name="remarks" placeholder="Remarks"/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="action_share_transfer" model="ir.actions.act_window">
+        <field name="name">Share Transfers</field>
+        <field name="res_model">calerp.share.transfer</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_equity_root" name="Equity Register" parent="account.menu_finance" sequence="7"
+              groups="account.group_account_invoice"/>
+    <menuitem id="menu_share_transfer" name="Share Transfers" parent="menu_equity_root" action="action_share_transfer" sequence="1"/>
+    <menuitem id="menu_shareholder" name="Shareholders" parent="menu_equity_root" action="action_shareholder" sequence="2"/>
+    <menuitem id="menu_share_holding" name="Share Register" parent="menu_equity_root" action="action_share_holding" sequence="3"/>
+    <menuitem id="menu_share_type" name="Share Types" parent="menu_equity_root" action="action_share_type" sequence="9"
+              groups="account.group_account_manager"/>
+</odoo>

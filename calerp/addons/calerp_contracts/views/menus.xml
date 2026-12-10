@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_contract_root" name="Contracts" parent="calerp_base.menu_calerp_root" sequence="10"/>
+    <menuitem id="menu_contract" name="Contracts" parent="menu_contract_root" action="action_contract" sequence="1"/>
+    <menuitem id="menu_contract_template" name="Contract Templates" parent="calerp_base.menu_calerp_config"
+              action="action_contract_template" sequence="20"/>
+</odoo>

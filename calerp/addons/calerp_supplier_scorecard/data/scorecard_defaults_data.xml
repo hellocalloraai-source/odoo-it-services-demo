@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="criteria_delivery" model="calerp.scorecard.criteria">
+            <field name="name">On-time Delivery</field>
+            <field name="formula">({cost_of_on_time_shipments} / {tot_cost_shipments}) * 100 if {tot_cost_shipments} else 100</field>
+            <field name="max_score">100</field>
+            <field name="weight">40</field>
+        </record>
+        <record id="criteria_quality" model="calerp.scorecard.criteria">
+            <field name="name">Quality (accepted vs received)</field>
+            <field name="formula">({total_accepted_items} / {total_received_items}) * 100 if {total_received_items} else 100</field>
+            <field name="max_score">100</field>
+            <field name="weight">40</field>
+        </record>
+        <record id="criteria_fulfilment" model="calerp.scorecard.criteria">
+            <field name="name">Order Fulfilment</field>
+            <field name="formula">min(100, {total_received_items} / {total_ordered} * 100) if {total_ordered} else 100</field>
+            <field name="max_score">100</field>
+            <field name="weight">20</field>
+        </record>
+
+        <record id="standing_very_poor" model="calerp.scorecard.standing">
+            <field name="name">Very Poor</field><field name="color">red</field>
+            <field name="min_grade">0</field><field name="max_grade">30</field>
+            <field name="prevent_rfqs">True</field><field name="prevent_pos">True</field>
+        </record>
+        <record id="standing_poor" model="calerp.scorecard.standing">
+            <field name="name">Poor</field><field name="color">yellow</field>
+            <field name="min_grade">30</field><field name="max_grade">50</field>
+            <field name="warn_rfqs">True</field><field name="warn_pos">True</field>
+        </record>
+        <record id="standing_average" model="calerp.scorecard.standing">
+            <field name="name">Average</field><field name="color">green</field>
+            <field name="min_grade">50</field><field name="max_grade">80</field>
+        </record>
+        <record id="standing_excellent" model="calerp.scorecard.standing">
+            <field name="name">Excellent</field><field name="color">blue</field>
+            <field name="min_grade">80</field><field name="max_grade">100</field>
+        </record>
+    </data>
+</odoo>

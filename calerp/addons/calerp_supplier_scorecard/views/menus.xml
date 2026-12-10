@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_supplier_scorecard" name="Supplier Scorecards" parent="purchase.menu_procurement_management"
+              action="action_supplier_scorecard" sequence="40"/>
+    <menuitem id="menu_scorecard_config" name="Supplier Scorecards" parent="purchase.menu_purchase_config"
+              sequence="50" groups="purchase.group_purchase_manager"/>
+    <menuitem id="menu_scorecard_criteria" name="Criteria" parent="menu_scorecard_config"
+              action="action_scorecard_criteria" sequence="1"/>
+    <menuitem id="menu_scorecard_standing" name="Standings" parent="menu_scorecard_config"
+              action="action_scorecard_standing" sequence="2"/>
+    <menuitem id="menu_scorecard_variable" name="Variables" parent="menu_scorecard_config"
+              action="action_scorecard_variable" sequence="3"/>
+</odoo>

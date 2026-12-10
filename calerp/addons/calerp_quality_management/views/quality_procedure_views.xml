@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="procedure_view_list" model="ir.ui.view">
+        <field name="name">calerp.quality.procedure.list</field>
+        <field name="model">calerp.quality.procedure</field>
+        <field name="arch" type="xml">
+            <list string="Procedures">
+                <field name="complete_name"/>
+                <field name="process_owner_id" widget="many2one_avatar_user"/>
+            </list>
+        </field>
+    </record>
+    <record id="procedure_view_form" model="ir.ui.view">
+        <field name="name">calerp.quality.procedure.form</field>
+        <field name="model">calerp.quality.procedure</field>
+        <field name="arch" type="xml">
+            <form string="Procedure">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title"><h1><field name="name" placeholder="e.g. Incoming inspection"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="parent_id"/>
+                            <field name="process_owner_id"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Steps">
+                            <field name="process_line_ids">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="description"/>
+                                    <field name="sub_procedure_id"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Sub-procedures">
+                            <field name="child_ids" readonly="1">
+                                <list><field name="name"/><field name="process_owner_id"/></list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="action_procedure" model="ir.actions.act_window">
+        <field name="name">Procedures</field>
+        <field name="res_model">calerp.quality.procedure</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Document your first procedure</p>
+            <p>Procedures describe how work is done, step by step, and who owns each process.</p></field>
+    </record>
+</odoo>

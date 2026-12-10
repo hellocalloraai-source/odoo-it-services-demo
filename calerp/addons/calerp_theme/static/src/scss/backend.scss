@@ -1,0 +1,207 @@
+// CalERP backend styling. Restyles Odoo's own views through their public
+// class names; no core template is patched.
+
+:root {
+    --calerp-accent: #{$o-action};
+    --calerp-accent-soft: #EEF2FF;
+    --calerp-surface: #FFFFFF;
+    --calerp-canvas: #F8FAFC;
+    --calerp-border: #E2E8F0;
+    --calerp-border-strong: #CBD5E1;
+    --calerp-text: #0F172A;
+    --calerp-text-muted: #64748B;
+    --calerp-radius: 6px;
+    --calerp-shadow: 0 1px 2px rgba(15, 23, 42, .06);
+    --calerp-ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+body.o_web_client {
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+    background-color: var(--calerp-canvas);
+    color: var(--calerp-text);
+}
+
+// ---- Navbar ---------------------------------------------------------------
+.o_main_navbar {
+    box-shadow: none;
+    .o_menu_brand {
+        font-weight: 600;
+        letter-spacing: -.01em;
+    }
+    .o_menu_sections .dropdown-toggle,
+    .o_menu_sections .o_nav_entry {
+        font-weight: 500;
+        border-radius: var(--calerp-radius);
+        margin: 0 1px;
+    }
+    .o_menu_toggle, .o_menu_brand, .o_nav_entry, .dropdown-toggle {
+        transition: background-color .15s var(--calerp-ease), color .15s var(--calerp-ease);
+    }
+}
+
+// ---- Control panel --------------------------------------------------------
+.o_control_panel {
+    background-color: var(--calerp-surface);
+    border-bottom: 1px solid var(--calerp-border);
+    .o_breadcrumb {
+        .active, .o_last_breadcrumb_item {
+            font-weight: 600;
+            letter-spacing: -.01em;
+            color: var(--calerp-text);
+        }
+    }
+    .o_searchview {
+        border-radius: var(--calerp-radius);
+        border-color: var(--calerp-border-strong);
+        &:focus-within {
+            border-color: var(--calerp-accent);
+            box-shadow: 0 0 0 3px rgba(29, 78, 216, .15);
+        }
+    }
+}
+
+// ---- Buttons --------------------------------------------------------------
+.o_web_client .btn {
+    border-radius: var(--calerp-radius);
+    font-weight: 500;
+    transition: background-color .15s var(--calerp-ease), border-color .15s var(--calerp-ease), box-shadow .15s var(--calerp-ease);
+    &:focus-visible {
+        box-shadow: 0 0 0 3px rgba(29, 78, 216, .25);
+    }
+}
+.o_web_client .btn-secondary {
+    background-color: var(--calerp-surface);
+    border-color: var(--calerp-border-strong);
+    color: var(--calerp-text);
+    &:hover {
+        background-color: #F1F5F9;
+    }
+}
+
+// ---- List views -----------------------------------------------------------
+.o_list_renderer {
+    background-color: var(--calerp-surface);
+    .o_list_table {
+        thead th {
+            background-color: #F8FAFC;
+            color: var(--calerp-text-muted);
+            font-size: .78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            border-bottom: 1px solid var(--calerp-border) !important;
+        }
+        tbody tr.o_data_row {
+            transition: background-color .12s var(--calerp-ease);
+            > td {
+                border-color: #F1F5F9;
+            }
+            &:hover > td {
+                background-color: #F8FAFC;
+            }
+        }
+        .o_list_number, td.o_list_number {
+            font-variant-numeric: tabular-nums;
+        }
+        tfoot td {
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+        }
+    }
+}
+
+// ---- Form views -----------------------------------------------------------
+.o_form_view {
+    .o_form_sheet_bg {
+        background-color: var(--calerp-canvas);
+    }
+    .o_form_sheet {
+        border: 1px solid var(--calerp-border);
+        border-radius: 8px;
+        box-shadow: var(--calerp-shadow);
+    }
+    .oe_title h1, .oe_title .o_field_widget {
+        font-weight: 600;
+        letter-spacing: -.02em;
+    }
+    .o_horizontal_separator, .o_group .o_horizontal_separator {
+        color: var(--calerp-text-muted);
+        font-size: .75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: .06em;
+        border-bottom: 1px solid var(--calerp-border);
+        padding-bottom: .35rem;
+    }
+    .o_notebook .nav-tabs .nav-link {
+        font-weight: 500;
+        color: var(--calerp-text-muted);
+        &.active {
+            color: var(--calerp-text);
+            border-bottom-color: var(--calerp-accent);
+        }
+    }
+    .o_statusbar_status .o_arrow_button_current {
+        background-color: var(--calerp-accent-soft) !important;
+        color: var(--calerp-accent) !important;
+        font-weight: 600;
+    }
+}
+
+// ---- Kanban ---------------------------------------------------------------
+.o_kanban_renderer .o_kanban_record {
+    border-radius: 8px;
+    border: 1px solid var(--calerp-border);
+    box-shadow: none;
+    transition: border-color .15s var(--calerp-ease), box-shadow .15s var(--calerp-ease), transform .15s var(--calerp-ease);
+    &:hover {
+        border-color: var(--calerp-border-strong);
+        box-shadow: 0 4px 12px rgba(15, 23, 42, .06);
+    }
+}
+
+// ---- Badges, tags, empty states ------------------------------------------
+.o_web_client .badge {
+    font-weight: 500;
+    border-radius: 999px;
+}
+.o_view_nocontent {
+    .o_nocontent_help {
+        color: var(--calerp-text-muted);
+        .o_view_nocontent_smiling_face::before,
+        .o_view_nocontent_empty_folder::before {
+            filter: grayscale(1);
+            opacity: .6;
+        }
+        p.o_view_nocontent_smiling_face,
+        p.o_view_nocontent_empty_folder,
+        > p:first-child {
+            color: var(--calerp-text);
+            font-weight: 600;
+        }
+    }
+}
+
+// ---- Notifications --------------------------------------------------------
+.o_notification_manager .o_notification {
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+}
+
+// ---- Loading indicator ----------------------------------------------------
+.o_loading_indicator {
+    background-color: var(--calerp-text);
+    color: #FFFFFF;
+    border-radius: var(--calerp-radius);
+    padding: 4px 10px;
+    font-size: .8rem;
+}
+
+// ---- Respect reduced motion ----------------------------------------------
+@media (prefers-reduced-motion: reduce) {
+    .o_web_client * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_party_item_user,party item user,model_calerp_party_item,base.group_user,1,0,0,0
+access_party_item_sale_manager,party item sales manager,model_calerp_party_item,sales_team.group_sale_manager,1,1,1,1
+access_party_item_purchase_manager,party item purchase manager,model_calerp_party_item,purchase.group_purchase_manager,1,1,1,1

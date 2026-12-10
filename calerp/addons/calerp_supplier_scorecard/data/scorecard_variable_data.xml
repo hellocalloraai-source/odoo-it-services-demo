@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="var_total_ordered" model="calerp.scorecard.variable"><field name="name">Total Ordered</field><field name="code">total_ordered</field><field name="description">Quantity ordered on confirmed purchase order lines scheduled in the period.</field></record>
+        <record id="var_total_invoiced" model="calerp.scorecard.variable"><field name="name">Total Invoiced</field><field name="code">total_invoiced</field><field name="description">Quantity billed on those lines.</field></record>
+        <record id="var_total_shipments" model="calerp.scorecard.variable"><field name="name">Total Shipments</field><field name="code">total_shipments</field><field name="description">Number of purchase order lines scheduled in the period.</field></record>
+        <record id="var_on_time" model="calerp.scorecard.variable"><field name="name">On-time Shipments</field><field name="code">on_time_shipment_num</field><field name="description">Lines fully received on or before their scheduled date.</field></record>
+        <record id="var_late" model="calerp.scorecard.variable"><field name="name">Late Shipments</field><field name="code">late_shipments</field><field name="description">Lines not fully received by their scheduled date.</field></record>
+        <record id="var_cost_on_time" model="calerp.scorecard.variable"><field name="name">Cost of On-time Shipments</field><field name="code">cost_of_on_time_shipments</field><field name="description">Untaxed value of on-time lines.</field></record>
+        <record id="var_cost_delayed" model="calerp.scorecard.variable"><field name="name">Cost of Delayed Shipments</field><field name="code">cost_of_delayed_shipments</field><field name="description">Untaxed value of late lines.</field></record>
+        <record id="var_tot_cost" model="calerp.scorecard.variable"><field name="name">Total Cost of Shipments</field><field name="code">tot_cost_shipments</field><field name="description">Untaxed value of all lines scheduled in the period.</field></record>
+        <record id="var_days_late" model="calerp.scorecard.variable"><field name="name">Total Days Late</field><field name="code">tot_days_late</field><field name="description">Days between the scheduled date and the last receipt, summed over late lines. Open late lines count up to the period end.</field></record>
+        <record id="var_received_items" model="calerp.scorecard.variable"><field name="name">Total Received Items</field><field name="code">total_received_items</field><field name="description">Quantity received from the supplier in the period.</field></record>
+        <record id="var_received_amount" model="calerp.scorecard.variable"><field name="name">Total Received Amount</field><field name="code">total_received_amount</field><field name="description">Value of goods received, at purchase price.</field></record>
+        <record id="var_rejected_items" model="calerp.scorecard.variable"><field name="name">Total Rejected Items</field><field name="code">total_rejected_items</field><field name="description">Quantity returned to the supplier in the period.</field></record>
+        <record id="var_rejected_amount" model="calerp.scorecard.variable"><field name="name">Total Rejected Amount</field><field name="code">total_rejected_amount</field><field name="description">Value of goods returned, at purchase price.</field></record>
+        <record id="var_accepted_items" model="calerp.scorecard.variable"><field name="name">Total Accepted Items</field><field name="code">total_accepted_items</field><field name="description">Received minus returned quantity.</field></record>
+        <record id="var_accepted_amount" model="calerp.scorecard.variable"><field name="name">Total Accepted Amount</field><field name="code">total_accepted_amount</field><field name="description">Received minus returned value.</field></record>
+        <record id="var_rfq_number" model="calerp.scorecard.variable"><field name="name">RFQ Total Number</field><field name="code">rfq_total_number</field><field name="description">RFQs and orders created for the supplier in the period.</field></record>
+        <record id="var_rfq_items" model="calerp.scorecard.variable"><field name="name">RFQ Total Items</field><field name="code">rfq_total_items</field><field name="description">Lines on those RFQs and orders.</field></record>
+        <record id="var_working_days" model="calerp.scorecard.variable"><field name="name">Total Working Days</field><field name="code">total_working_days</field><field name="description">Calendar days in the period.</field></record>
+    </data>
+</odoo>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="report_layout_calerp" model="report.layout">
+        <field name="name">CalERP</field>
+        <field name="sequence">1</field>
+        <field name="view_id" ref="calerp_theme.external_layout_calerp"/>
+    </record>
+</odoo>

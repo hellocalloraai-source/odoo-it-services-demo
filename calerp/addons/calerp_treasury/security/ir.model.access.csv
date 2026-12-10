@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_bg_auditor,bank guarantee auditor,model_calerp_bank_guarantee,calerp_base.group_calerp_auditor,1,0,0,0
+access_bg_invoice,bank guarantee billing,model_calerp_bank_guarantee,account.group_account_invoice,1,0,0,0
+access_bg_account,bank guarantee accountant,model_calerp_bank_guarantee,account.group_account_user,1,1,1,0
+access_bg_manager,bank guarantee manager,model_calerp_bank_guarantee,account.group_account_manager,1,1,1,1
+access_id_auditor,invoice discounting auditor,model_calerp_invoice_discounting,calerp_base.group_calerp_auditor,1,0,0,0
+access_id_invoice,invoice discounting billing,model_calerp_invoice_discounting,account.group_account_invoice,1,0,0,0
+access_id_account,invoice discounting accountant,model_calerp_invoice_discounting,account.group_account_user,1,1,1,0
+access_id_manager,invoice discounting manager,model_calerp_invoice_discounting,account.group_account_manager,1,1,1,1
+access_idl_auditor,discounted invoice auditor,model_calerp_invoice_discounting_line,calerp_base.group_calerp_auditor,1,0,0,0
+access_idl_invoice,discounted invoice billing,model_calerp_invoice_discounting_line,account.group_account_invoice,1,0,0,0
+access_idl_account,discounted invoice accountant,model_calerp_invoice_discounting_line,account.group_account_user,1,1,1,1

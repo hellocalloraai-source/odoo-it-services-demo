@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Root app menu that groups the CalERP registers (contracts, quality, treasury, equity, scorecards). -->
+    <menuitem id="menu_calerp_root"
+              name="CalERP"
+              sequence="1"
+              web_icon="calerp_base,static/description/icon.png"/>
+    <menuitem id="menu_calerp_config"
+              name="Configuration"
+              parent="menu_calerp_root"
+              sequence="100"
+              groups="calerp_base.group_calerp_manager"/>
+</odoo>

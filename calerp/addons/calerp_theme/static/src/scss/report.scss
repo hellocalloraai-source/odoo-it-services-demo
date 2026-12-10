@@ -1,0 +1,37 @@
+// CalERP printed documents (quotes, orders, invoices, delivery slips).
+.o_calerp_report_header {
+    border-top: 4px solid #1D4ED8;
+    padding-top: 10px;
+}
+.o_report_layout_calerp {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+    h2, h3 {
+        font-weight: 600;
+        letter-spacing: -.01em;
+    }
+    table.table {
+        font-variant-numeric: tabular-nums;
+        thead th {
+            color: #475569;
+            font-size: .8em;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            border-bottom: 1px solid #CBD5E1 !important;
+            background: transparent;
+        }
+        tbody td {
+            border-color: #E2E8F0;
+        }
+    }
+    #total table, .o_total_table {
+        tr.o_total td, tr.border-black td {
+            border-top: 1px solid #0F172A !important;
+            font-weight: 600;
+        }
+    }
+}
+.o_calerp_report_footer {
+    color: #64748B;
+    font-size: .8em;
+}

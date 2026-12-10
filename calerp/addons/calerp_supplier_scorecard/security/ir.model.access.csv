@@ -1,0 +1,21 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sc_variable_user,scorecard variable user,model_calerp_scorecard_variable,purchase.group_purchase_user,1,0,0,0
+access_sc_variable_mgr,scorecard variable manager,model_calerp_scorecard_variable,purchase.group_purchase_manager,1,1,1,1
+access_sc_criteria_user,scorecard criteria user,model_calerp_scorecard_criteria,purchase.group_purchase_user,1,0,0,0
+access_sc_criteria_mgr,scorecard criteria manager,model_calerp_scorecard_criteria,purchase.group_purchase_manager,1,1,1,1
+access_sc_standing_user,scorecard standing user,model_calerp_scorecard_standing,purchase.group_purchase_user,1,0,0,0
+access_sc_standing_mgr,scorecard standing manager,model_calerp_scorecard_standing,purchase.group_purchase_manager,1,1,1,1
+access_sc_user,scorecard user,model_calerp_supplier_scorecard,purchase.group_purchase_user,1,0,0,0
+access_sc_mgr,scorecard manager,model_calerp_supplier_scorecard,purchase.group_purchase_manager,1,1,1,1
+access_sc_all,scorecard internal read,model_calerp_supplier_scorecard,base.group_user,1,0,0,0
+access_sc_crit_line_user,scorecard criteria line user,model_calerp_supplier_scorecard_criteria,purchase.group_purchase_user,1,0,0,0
+access_sc_crit_line_mgr,scorecard criteria line manager,model_calerp_supplier_scorecard_criteria,purchase.group_purchase_manager,1,1,1,1
+access_sc_stand_line_user,scorecard standing line user,model_calerp_supplier_scorecard_standing,purchase.group_purchase_user,1,0,0,0
+access_sc_stand_line_mgr,scorecard standing line manager,model_calerp_supplier_scorecard_standing,purchase.group_purchase_manager,1,1,1,1
+access_sc_stand_line_all,scorecard standing line internal,model_calerp_supplier_scorecard_standing,base.group_user,1,0,0,0
+access_sc_period_user,scorecard period user,model_calerp_supplier_scorecard_period,purchase.group_purchase_user,1,0,0,0
+access_sc_period_mgr,scorecard period manager,model_calerp_supplier_scorecard_period,purchase.group_purchase_manager,1,1,1,1
+access_sc_period_var_user,scorecard period variable user,model_calerp_supplier_scorecard_period_variable,purchase.group_purchase_user,1,0,0,0
+access_sc_period_var_mgr,scorecard period variable manager,model_calerp_supplier_scorecard_period_variable,purchase.group_purchase_manager,1,1,1,1
+access_sc_period_crit_user,scorecard period criteria user,model_calerp_supplier_scorecard_period_criteria,purchase.group_purchase_user,1,0,0,0
+access_sc_period_crit_mgr,scorecard period criteria manager,model_calerp_supplier_scorecard_period_criteria,purchase.group_purchase_manager,1,1,1,1

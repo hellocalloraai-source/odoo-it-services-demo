@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Page title and favicon for every page served by Odoo -->
+    <template id="layout_brand" inherit_id="web.layout" name="CalERP: page title and favicon">
+        <xpath expr="//title" position="replace">
+            <title t-esc="title or 'CalERP'"/>
+        </xpath>
+        <xpath expr="//link[@rel='shortcut icon']" position="replace">
+            <link type="image/x-icon" rel="shortcut icon" t-att-href="x_icon or '/calerp_theme/static/src/img/favicon.ico'"/>
+        </xpath>
+    </template>
+
+    <!-- "Powered by" line in portal and website footers -->
+    <template id="brand_promotion_message_calerp" inherit_id="web.brand_promotion_message" name="CalERP: brand line">
+        <xpath expr="//t[@t-set='odoo_logo']" position="replace"/>
+        <xpath expr="//t[@t-set='final_message']" position="replace">
+            <t t-set="final_message">CalERP by Callora%s%s</t>
+        </xpath>
+        <xpath expr="//t[@t-out]" position="replace">
+            <t t-out="final_message % ('', _message and (' - ' + _message) or '')"/>
+        </xpath>
+    </template>
+
+    <!-- Login, sign-up and password reset pages -->
+    <template id="login_layout_calerp" inherit_id="web.login_layout" name="CalERP: login layout">
+        <xpath expr="//div[hasclass('container')]" position="replace">
+            <t t-set="calerp_company" t-value="request.env['res.company'].sudo().search([], limit=1, order='id')"/>
+            <t t-set="calerp_name" t-value="calerp_company.calerp_product_name or 'CalERP'"/>
+            <div class="o_calerp_login">
+                <aside class="o_calerp_login_brand d-none d-lg-flex">
+                    <div class="o_calerp_login_brand_top">
+                        <img src="/calerp_theme/static/src/img/calerp_mark.svg" alt="" width="36" height="36"/>
+                        <span class="o_calerp_wordmark" t-out="calerp_name"/>
+                    </div>
+                    <div class="o_calerp_login_brand_body">
+                        <h1 t-out="calerp_company.calerp_tagline or 'Intelligent Business Management Platform'"/>
+                        <ul class="o_calerp_login_points">
+                            <li>Finance, sales, purchasing, inventory and manufacturing in one place</li>
+                            <li>Approvals, audit trail and role-based access built in</li>
+                            <li>Live dashboards for every team</li>
+                        </ul>
+                    </div>
+                    <div class="o_calerp_login_brand_foot">CalERP by Callora</div>
+                </aside>
+                <main class="o_calerp_login_panel">
+                    <div t-attf-class="o_calerp_login_card {{login_card_classes}} o_database_list">
+                        <div class="o_calerp_login_logo">
+                            <t t-if="calerp_company.uses_default_logo">
+                                <h2 class="o_calerp_login_title">Sign in</h2>
+                                <p class="o_calerp_login_subtitle">to <t t-out="calerp_name"/></p>
+                            </t>
+                            <img t-else="" t-attf-src="/web/binary/company_logo{{ '?dbname='+db if db else '' }}" alt="Company logo"/>
+                        </div>
+                        <t t-out="0"/>
+                        <div class="o_calerp_login_footer" t-if="not disable_footer">
+                            <t t-if="not disable_database_manager">
+                                <a href="/web/database/manager">Manage databases</a>
+                                <span class="o_calerp_dot" aria-hidden="true">·</span>
+                            </t>
+                            <span>CalERP by Callora</span>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </xpath>
+    </template>
+</odoo>

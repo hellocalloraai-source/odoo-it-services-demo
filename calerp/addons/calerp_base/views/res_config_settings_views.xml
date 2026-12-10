@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_calerp" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.calerp</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="5"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="CalERP" string="CalERP" name="calerp_base" groups="calerp_base.group_calerp_manager">
+                    <block title="Brand" id="calerp_brand">
+                        <setting id="calerp_product_name" string="Product name" help="Shown in the browser title, login page, emails and printed documents.">
+                            <field name="calerp_product_name"/>
+                        </setting>
+                        <setting id="calerp_tagline" string="Tagline" help="Shown under the product name on the login page.">
+                            <field name="calerp_tagline"/>
+                        </setting>
+                        <setting id="calerp_support_email" string="Support email" help="Shown in email footers and on error pages.">
+                            <field name="calerp_support_email" placeholder="support@example.com"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_calerp_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'calerp_base', 'bin_size': False}</field>
+    </record>
+
+    <menuitem id="menu_calerp_settings" name="Settings" parent="menu_calerp_config"
+              action="action_calerp_settings" sequence="1"/>
+</odoo>

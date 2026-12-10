@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Who sees which contracts (as in ERPNext): sales managers see customer contracts,
+         purchase managers see supplier contracts, HR officers see employee contracts.
+         CalERP managers see all. -->
+    <record id="rule_contract_customer" model="ir.rule">
+        <field name="name">Contracts: customer contracts for sales</field>
+        <field name="model_id" ref="model_calerp_contract"/>
+        <field name="domain_force">[('party_type', '=', 'customer')]</field>
+        <field name="groups" eval="[(4, ref('sales_team.group_sale_salesman_all_leads'))]"/>
+    </record>
+    <record id="rule_contract_supplier" model="ir.rule">
+        <field name="name">Contracts: supplier contracts for purchasing</field>
+        <field name="model_id" ref="model_calerp_contract"/>
+        <field name="domain_force">[('party_type', '=', 'supplier')]</field>
+        <field name="groups" eval="[(4, ref('purchase.group_purchase_user'))]"/>
+    </record>
+    <record id="rule_contract_employee" model="ir.rule">
+        <field name="name">Contracts: employee contracts for HR</field>
+        <field name="model_id" ref="model_calerp_contract"/>
+        <field name="domain_force">[('party_type', '=', 'employee')]</field>
+        <field name="groups" eval="[(4, ref('hr.group_hr_user'))]"/>
+    </record>
+    <record id="rule_contract_all" model="ir.rule">
+        <field name="name">Contracts: all for CalERP managers</field>
+        <field name="model_id" ref="model_calerp_contract"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('calerp_base.group_calerp_manager'))]"/>
+    </record>
+    <record id="rule_contract_company" model="ir.rule">
+        <field name="name">Contracts: multi-company</field>
+        <field name="model_id" ref="model_calerp_contract"/>
+        <field name="global" eval="True"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_contract_fulfilment" model="ir.rule">
+        <field name="name">Contract requirements follow their contract</field>
+        <field name="model_id" ref="model_calerp_contract_fulfilment"/>
+        <field name="global" eval="True"/>
+        <field name="domain_force">[('contract_id.company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>

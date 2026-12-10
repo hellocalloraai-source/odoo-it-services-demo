@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_partner_form_calerp_scorecard" model="ir.ui.view">
+        <field name="name">res.partner.form.calerp.scorecard</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_calerp_open_scorecard" type="object" class="oe_stat_button" icon="fa-star-half-o"
+                        groups="purchase.group_purchase_user" invisible="not calerp_scorecard_id">
+                    <div class="o_stat_info">
+                        <span class="o_stat_value"><field name="calerp_supplier_score"/></span>
+                        <span class="o_stat_text"><field name="calerp_supplier_standing"/></span>
+                    </div>
+                </button>
+                <field name="calerp_scorecard_id" invisible="1"/>
+            </div>
+        </field>
+    </record>
+</odoo>

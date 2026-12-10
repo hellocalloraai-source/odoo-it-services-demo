@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_share_type_user,share type user,model_calerp_share_type,account.group_account_invoice,1,0,0,0
+access_share_type_mgr,share type manager,model_calerp_share_type,account.group_account_manager,1,1,1,1
+access_shareholder_user,shareholder user,model_calerp_shareholder,account.group_account_invoice,1,0,0,0
+access_shareholder_mgr,shareholder manager,model_calerp_shareholder,account.group_account_manager,1,1,1,1
+access_shareholder_auditor,shareholder auditor,model_calerp_shareholder,calerp_base.group_calerp_auditor,1,0,0,0
+access_holding_user,holding user,model_calerp_share_holding,account.group_account_invoice,1,0,0,0
+access_holding_auditor,holding auditor,model_calerp_share_holding,calerp_base.group_calerp_auditor,1,0,0,0
+access_holding_mgr,holding manager,model_calerp_share_holding,account.group_account_manager,1,0,0,0
+access_share_transfer_user,share transfer user,model_calerp_share_transfer,account.group_account_invoice,1,0,0,0
+access_share_transfer_auditor,share transfer auditor,model_calerp_share_transfer,calerp_base.group_calerp_auditor,1,0,0,0
+access_share_transfer_mgr,share transfer manager,model_calerp_share_transfer,account.group_account_manager,1,1,1,1

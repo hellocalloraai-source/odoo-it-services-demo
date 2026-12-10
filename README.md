@@ -4,6 +4,8 @@ All data in this repository is **simulated**. It is not real client or employee 
 
 This repository holds the seed pack, build scripts and demo materials for an IT services pilot built on an Odoo 19 Enterprise trial with India localization.
 
+> **CalERP by Callora** (a complete, self-hosted ERP on Odoo 19 Community for Indian businesses) lives in [`calerp/`](calerp/README.md). Start with its README.
+
 ## Contents
 
 | Path | What it is |

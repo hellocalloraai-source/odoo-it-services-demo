@@ -1,0 +1,22 @@
+{
+    "name": "CalERP Contracts",
+    "summary": "Contract register for customers, suppliers and employees: templates, signatures, validity and fulfilment checklists",
+    "version": "19.0.1.0.0",
+    "category": "CalERP/Sales",
+    "author": "Callora",
+    "website": "https://callora.co.in",
+    "license": "LGPL-3",
+    "depends": ["calerp_base", "sale_management", "purchase", "hr", "project", "mail"],
+    "data": [
+        "security/calerp_contracts_security.xml",
+        "security/ir.model.access.csv",
+        "data/ir_sequence.xml",
+        "data/ir_cron.xml",
+        "views/contract_template_views.xml",
+        "views/contract_views.xml",
+        "views/menus.xml",
+        "report/contract_report.xml",
+    ],
+    "installable": True,
+    "application": True,
+}

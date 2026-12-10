@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_treasury_root" name="Treasury" parent="account.menu_finance" sequence="6"
+              groups="account.group_account_invoice"/>
+    <menuitem id="menu_bank_guarantee" name="Bank Guarantees" parent="menu_treasury_root" action="action_bank_guarantee" sequence="1"/>
+    <menuitem id="menu_invoice_discounting" name="Invoice Discounting" parent="menu_treasury_root"
+              action="action_invoice_discounting" sequence="2"/>
+</odoo>

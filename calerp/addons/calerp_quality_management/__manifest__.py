@@ -1,0 +1,27 @@
+{
+    "name": "CalERP Quality Management",
+    "summary": "Quality management system: goals and objectives, procedures, scheduled reviews, "
+               "corrective and preventive actions, meetings, feedback and non-conformances",
+    "version": "19.0.1.0.0",
+    "category": "CalERP/Quality",
+    "author": "Callora",
+    "website": "https://callora.co.in",
+    "license": "LGPL-3",
+    "depends": ["calerp_base", "mail", "uom"],
+    "data": [
+        "security/quality_security.xml",
+        "security/ir.model.access.csv",
+        "data/ir_sequence.xml",
+        "data/ir_cron.xml",
+        "views/quality_procedure_views.xml",
+        "views/quality_goal_views.xml",
+        "views/quality_review_views.xml",
+        "views/quality_action_views.xml",
+        "views/quality_meeting_views.xml",
+        "views/quality_feedback_views.xml",
+        "views/non_conformance_views.xml",
+        "views/menus.xml",
+    ],
+    "installable": True,
+    "application": True,
+}

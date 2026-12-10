@@ -1,0 +1,4 @@
+deploy/.env
+oca/
+__pycache__/
+*.pyc

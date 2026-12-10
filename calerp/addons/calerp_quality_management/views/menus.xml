@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_quality_root" name="Quality" sequence="60"
+              web_icon="calerp_quality_management,static/description/icon.png"
+              groups="calerp_quality_management.group_quality_user"/>
+    <menuitem id="menu_quality_ops" name="Quality" parent="menu_quality_root" sequence="1"/>
+    <menuitem id="menu_quality_review" name="Reviews" parent="menu_quality_ops" action="action_review" sequence="1"/>
+    <menuitem id="menu_quality_action" name="Actions" parent="menu_quality_ops" action="action_action" sequence="2"/>
+    <menuitem id="menu_quality_nc" name="Non-conformances" parent="menu_quality_ops" action="action_nc" sequence="3"/>
+    <menuitem id="menu_quality_meeting" name="Meetings" parent="menu_quality_ops" action="action_meeting" sequence="4"/>
+    <menuitem id="menu_quality_feedback" name="Feedback" parent="menu_quality_ops" action="action_feedback" sequence="5"/>
+    <menuitem id="menu_quality_setup" name="Setup" parent="menu_quality_root" sequence="50"
+              groups="calerp_quality_management.group_quality_manager"/>
+    <menuitem id="menu_quality_goal" name="Goals" parent="menu_quality_setup" action="action_goal" sequence="1"/>
+    <menuitem id="menu_quality_procedure" name="Procedures" parent="menu_quality_setup" action="action_procedure" sequence="2"/>
+    <menuitem id="menu_quality_feedback_template" name="Feedback Templates" parent="menu_quality_setup"
+              action="action_feedback_template" sequence="3"/>
+</odoo>

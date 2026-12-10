@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_calerp_approval_rule_user,calerp.approval.rule user,model_calerp_approval_rule,base.group_user,1,0,0,0
+access_calerp_approval_rule_manager,calerp.approval.rule manager,model_calerp_approval_rule,calerp_base.group_calerp_manager,1,1,1,1

@@ -1,0 +1,22 @@
+{
+    "name": "CalERP Supplier Scorecard",
+    "summary": "Score vendors on delivery, quality and fulfilment per period, with standings that warn or block RFQs and purchase orders",
+    "version": "19.0.1.0.0",
+    "category": "CalERP/Purchasing",
+    "author": "Callora",
+    "website": "https://callora.co.in",
+    "license": "LGPL-3",
+    "depends": ["calerp_base", "purchase_stock"],
+    "data": [
+        "security/ir.model.access.csv",
+        "data/scorecard_variable_data.xml",
+        "data/scorecard_defaults_data.xml",
+        "data/ir_cron.xml",
+        "views/scorecard_setup_views.xml",
+        "views/scorecard_views.xml",
+        "views/res_partner_views.xml",
+        "views/menus.xml",
+    ],
+    "installable": True,
+    "application": False,
+}

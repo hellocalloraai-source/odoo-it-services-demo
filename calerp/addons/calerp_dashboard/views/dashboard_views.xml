@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_calerp_dashboard" model="ir.actions.client">
+        <field name="name">Dashboard</field>
+        <field name="tag">calerp_dashboard.home</field>
+    </record>
+
+    <menuitem id="menu_calerp_dashboard_root"
+              name="Dashboard"
+              action="action_calerp_dashboard"
+              sequence="0"
+              web_icon="calerp_dashboard,static/description/icon.png"/>
+</odoo>

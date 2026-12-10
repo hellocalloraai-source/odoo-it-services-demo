@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_quality_review" model="ir.sequence">
+        <field name="name">Quality Review</field><field name="code">calerp.quality.review</field>
+        <field name="prefix">QR/%(year)s/</field><field name="padding">4</field><field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_quality_action" model="ir.sequence">
+        <field name="name">Quality Action</field><field name="code">calerp.quality.action</field>
+        <field name="prefix">QA/%(year)s/</field><field name="padding">4</field><field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_quality_feedback" model="ir.sequence">
+        <field name="name">Quality Feedback</field><field name="code">calerp.quality.feedback</field>
+        <field name="prefix">QF/%(year)s/</field><field name="padding">4</field><field name="company_id" eval="False"/>
+    </record>
+    <record id="seq_quality_nc" model="ir.sequence">
+        <field name="name">Non-conformance</field><field name="code">calerp.quality.nc</field>
+        <field name="prefix">NC/%(year)s/</field><field name="padding">4</field><field name="company_id" eval="False"/>
+    </record>
+</odoo>

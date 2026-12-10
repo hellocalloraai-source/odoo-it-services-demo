@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ir_cron_contract_status" model="ir.cron">
+        <field name="name">CalERP: update contract status</field>
+        <field name="model_id" ref="model_calerp_contract"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_update_status()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="active">True</field>
+    </record>
+</odoo>

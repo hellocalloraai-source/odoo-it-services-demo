@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="account_move_form_calerp_discounted" model="ir.ui.view">
+        <field name="name">account.move.form.calerp.discounted</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <field name="calerp_is_discounted" invisible="1"/>
+                <div class="alert alert-info mb-0 rounded-0 border-0 border-bottom" role="status" invisible="not calerp_is_discounted">
+                    <i class="fa fa-university me-2" aria-hidden="true"/>This invoice is financed under an invoice discounting.
+                </div>
+            </xpath>
+        </field>
+    </record>
+    <record id="account_move_search_calerp_discounted" model="ir.ui.view">
+        <field name="name">account.move.search.calerp.discounted</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_account_invoice_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[1]" position="before">
+                <filter name="calerp_discounted" string="Discounted" domain="[('calerp_is_discounted', '=', True)]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
